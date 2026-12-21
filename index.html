@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Japan 2027</title>
-<meta name="app-version" content="0.4.6">
+<meta name="app-version" content="0.5.0">
 <meta name="japan-invite-support" content="1">
 <link rel="icon" id="japan-favicon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkphcGFuIOKAlCBUb3JpaSBmYXZpY29uIj48dGl0bGU+SmFwYW4g4oCUIFRvcmlpIGZhdmljb248L3RpdGxlPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjgiIGZpbGw9IiNGRkYzREQiLz48Y2lyY2xlIGN4PSI0NSIgY3k9IjEzIiByPSI3IiBmaWxsPSIjQzkyMzIwIi8+PHBhdGggZD0iTTYgMjIgUTMyIDMzIDU4IDIyIEw1MyAzMCBRMzIgMzUgMTEgMzAgWiBNMTYgMzFIMjFMMTkgNTVIMTRaIE00MyAzMUg0OEw1MCA1NUg0NVogTTEyIDM3SDUyVjQxSDEyWiIgZmlsbD0iIzIxNDUyRCIvPjwvc3ZnPgo=" data-dark="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkphcGFuIOKAlCBUb3JpaSBmYXZpY29uIGRhcmsiPjx0aXRsZT5KYXBhbiDigJQgVG9yaWkgZmF2aWNvbiBkYXJrPC90aXRsZT48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSI4IiBmaWxsPSIjMTgyQjIwIi8+PGNpcmNsZSBjeD0iNDUiIGN5PSIxMyIgcj0iNyIgZmlsbD0iI0YwNUM1MCIvPjxwYXRoIGQ9Ik02IDIyIFEzMiAzMyA1OCAyMiBMNTMgMzAgUTMyIDM1IDExIDMwIFogTTE2IDMxSDIxTDE5IDU1SDE0WiBNNDMgMzFINDhMNTAgNTVINDVaIE0xMiAzN0g1MlY0MUgxMloiIGZpbGw9IiNGRkYzREQiLz48L3N2Zz4K" data-light="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkphcGFuIOKAlCBUb3JpaSBmYXZpY29uIj48dGl0bGU+SmFwYW4g4oCUIFRvcmlpIGZhdmljb248L3RpdGxlPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjgiIGZpbGw9IiNGRkYzREQiLz48Y2lyY2xlIGN4PSI0NSIgY3k9IjEzIiByPSI3IiBmaWxsPSIjQzkyMzIwIi8+PHBhdGggZD0iTTYgMjIgUTMyIDMzIDU4IDIyIEw1MyAzMCBRMzIgMzUgMTEgMzAgWiBNMTYgMzFIMjFMMTkgNTVIMTRaIE00MyAzMUg0OEw1MCA1NUg0NVogTTEyIDM3SDUyVjQxSDEyWiIgZmlsbD0iIzIxNDUyRCIvPjwvc3ZnPgo=">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png"><link rel="manifest" href="./manifest.webmanifest">
@@ -532,7 +532,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </script>
 <script>
 'use strict';
-const APP_VERSION='0.4.6';
+const APP_VERSION='0.5.0';
 const ICONS={search:'<circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/>',bookmark:'<path d="M6 4h12v17l-6-4-6 4z"/>',sparkles:'<path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5zM19 2v4m-2-2h4"/>',home:'<path d="M3 10 12 3l9 7v11h-7v-7h-4v7H3z"/>',calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15h2m4 0h2m-8 3h2"/>',ticket:'<path d="M3 7h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4zM14 7v3m0 3v2m0 2v2"/>',train:'<rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 10h14M8 21l2-3m6 0 2 3M9 14h.1m5.9 0h.1"/>',map:'<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/>',wallet:'<rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18m0 3h-6v5h6m-4-2.5h.1"/>',settings:'<path d="M4 7h3m5 0h8M4 12h10m5 0h1M4 17h3m5 0h8"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="16.5" cy="12" r="2.5"/><circle cx="9.5" cy="17" r="2.5"/>',plane:'<path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/>',hotel:'<path d="M3 20V4m18 16V10H3m0 6h18M7 10V7h5v3"/>',pin:'<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/>',food:'<path d="M5 3v8m3-8v8m3-8v8M5 8h6m-3 3v10M19 3c-3 3-4 7-4 10h4m0-10v18"/>',landmark:'<path d="M3 8 12 3l9 5zM4 20h16M6 9v8m4-8v8m4-8v8m4-8v8M3 18h18"/>',plus:'<path d="M12 5v14M5 12h14"/>',edit:'<path d="m14 5 5 5M4 20l5-1L21 7l-4-4L4 16z"/>',trash:'<path d="M3 6h18M9 6V3h6v3m-10 0 1 15h12l1-15M10 10v7m4-7v7"/>',x:'<path d="m6 6 12 12M18 6 6 18"/>',arrow:'<path d="m9 6 6 6-6 6"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/>',moon:'<path d="M20 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11z"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.1"/>',users:'<circle cx="9" cy="8" r="3"/><path d="M2 21v-3a7 7 0 0 1 14 0v3M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 4 5v2"/>',check:'<path d="m4 12 5 5L20 6"/>',up:'<path d="m6 15 6-6 6 6"/>',down:'<path d="m6 9 6 6 6-6"/>',download:'<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>',external:'<path d="M13 3h8v8m0-8L10 14M10 3H3v18h18v-7"/>',compass:'<circle cx="12" cy="12" r="9"/><path d="m15 9-2 4-4 2 2-4z"/>'};
 const ico=n=>'<span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24">'+(ICONS[n]||ICONS.pin)+'</svg></span>';
 let CITIES=[];
@@ -602,7 +602,7 @@ function currentDay(){return Math.ceil((new Date(remote.trip.start_on+'T00:00:00
 function reservationDateLabel(r){const from=r.from||r.to,to=r.to||from;return from?(dateFmt(from)+(to!==from?' – '+dateFmt(to):'')):'—'}
 function reservationIcon(r){return ico(r.type==='flight'?'plane':r.type)}
 function reservationSummary(r){const place=r.route||reservationCity(r);return '<article class="panel booking-summary"><span class="item-icon" aria-hidden="true">'+reservationIcon(r)+'</span><div class="booking-copy"><div class="booking-heading"><h3>'+esc(r.title)+'</h3>'+'</div><div class="booking-details">'+(place?'<span class="booking-place">'+esc(place)+'</span>':'')+'<span class="booking-date">'+esc(reservationDateLabel(r))+(r.time?' · '+esc(r.time):'')+'</span></div></div></article>'}
-function reservationDetail(r){return '<article class="panel reservation booking-detail"><div class="booking-head"><span class="item-icon" aria-hidden="true">'+reservationIcon(r)+'</span><div class="booking-copy"><div class="booking-heading"><h3>'+esc(r.title)+'</h3>'+'</div><div class="meta">'+scopeLabel(r)+'<span class="badge">'+esc(categories[r.type]||r.type)+'</span>'+(reservationCity(r)?'<span class="badge">'+esc(reservationCity(r))+'</span>':'')+'</div></div></div><div class="booking-body">'+(r.route?'<div class="routecode">'+esc(r.route)+'</div>':'')+'<p class="booking-date muted">'+esc(reservationDateLabel(r))+(r.time?' · '+esc(r.time):'')+'</p>'+((r.address||knownHotel(r)?.address)?'<p class="muted">'+esc(r.address||knownHotel(r).address)+'</p>':'')+(r.code?'<p class="muted">Cod: '+esc(r.code)+'</p>':'')+(r.cancel?'<p class="muted">Anulare gratuită până la '+dateFmt(r.cancel)+'</p>':'')+(r.note?'<p class="muted booking-note">'+esc(r.note)+'</p>':'')+'</div><div class="booking-footer"><div class="booking-cost"><div class="amount">'+esc(reservationAmount(r,'cost'))+'</div>'+(r.paid!=null?'<small>Achitat: '+esc(reservationAmount(r,'paid'))+'</small>':'')+'</div>'+actions('reservations',r)+'</div></article>'}
+function reservationDetail(r){return '<article class="panel reservation booking-detail"><div class="booking-head"><span class="item-icon" aria-hidden="true">'+reservationIcon(r)+'</span><div class="booking-copy"><div class="booking-heading"><h3>'+esc(r.title)+'</h3>'+'</div><div class="meta">'+scopeLabel(r)+'<span class="badge">'+esc(categories[r.type]||r.type)+'</span>'+(reservationCity(r)?'<span class="badge">'+esc(reservationCity(r))+'</span>':'')+'</div></div></div><div class="booking-body">'+(r.route?'<div class="routecode">'+esc(r.route)+'</div>':'')+'<p class="booking-date muted">'+esc(reservationDateLabel(r))+(r.time?' · '+esc(r.time):'')+'</p>'+((r.address||knownHotel(r)?.address)?'<p class="muted">'+esc(r.address||knownHotel(r).address)+'</p>':'')+(r.cancel?'<p class="muted">Anulare gratuită până la '+dateFmt(r.cancel)+'</p>':'')+(r.note?'<p class="muted booking-note">'+esc(r.note)+'</p>':'')+'</div><div class="booking-footer"><div class="booking-cost"><div class="amount">'+esc(reservationAmount(r,'cost'))+'</div>'+(r.paid!=null?'<small>Achitat: '+esc(reservationAmount(r,'paid'))+'</small>':'')+'</div>'+actions('reservations',r)+'</div></article>'}
 function home(){const delta=currentDay();const confirmed=records("reservations");return '<section class="hero"><div class="hero-art" aria-hidden="true"></div><div class="hero-content"><div class="eyebrow">'+dateFmt(remote.trip.start_on)+' – '+dateFmt(remote.trip.end_on)+'</div><h1>'+esc(family().name)+'</h1><p>'+people()+' participanți · '+'Vacanța familiei'+' · 12 nopți în Japonia</p><div class="countdown"><strong>'+Math.max(0,delta)+'</strong><span>'+ (delta>0?'zile până la plecare':delta===0?'ziua plecării':'zile rămase până la plecare')+'</span></div></div></section>'+section('Rezumatul vacanței')+'<div class="grid cols4">'+stat('Zboruri salvate',confirmed.filter(x=>x.type==='flight').length+' segmente','plane','reservations')+stat('Cazări salvate',confirmed.filter(x=>x.type==='hotel').length+' / '+CITIES.length,'hotel','reservations')+stat('Transferuri',records("transports").length+' rute','train','transport')+stat(identity().role==='member'?'Buget vizibil':'Buget estimat',convert(totals().total),'wallet','budget')+'</div>'+section('Traseul nostru','<button class="btn" data-nav="map">'+ico('map')+' Hartă</button>')+'<div class="route">'+CITIES.map(c=>'<button class="route-city" data-city="'+c.id+'" data-nav="itinerary"><span class="city-photo" data-place="'+c.id+'" aria-hidden="true"><span class="kanji">'+c.kanji+'</span></span><span class="route-caption"><span class="route-info"><span class="city-name">'+c.name+'</span><small>'+range(c)+' · '+c.nights+' nopți</small></span>'+ico('arrow')+'</span></button>').join('')+'</div>'+section('Rezervări salvate','<button class="btn" data-nav="reservations">Vezi toate '+ico('arrow')+'</button>')+'<div class="grid booking-grid">'+(confirmed.some(r=>r.type==='flight'||r.type==='hotel')?confirmed.filter(r=>r.type==='flight'||r.type==='hotel').slice(0,5).map(reservationSummary).join(''):'<div class="panel empty booking-empty">Nicio rezervare salvată.</div>')+'</div>' ;}
 function cityTabs(){return '<div class="tabs city-tabs" role="group" aria-label="Selectează orașul">'+CITIES.map(c=>'<button class="tab '+(activeCity===c.id?'active':'')+'" data-city="'+c.id+'" aria-pressed="'+(activeCity===c.id)+'">'+c.name+'</button>').join('')+'</div>'}
 function dateTabs(){const dates=days(city(activeCity)),index=Math.max(0,dates.indexOf(activeDate));return '<div class="dates" role="group" aria-label="Selectează ziua" style="--day-count:'+dates.length+';--day-index:'+index+'">'+dates.map(d=>'<button class="datebtn '+(activeDate===d?'active':'')+'" data-date="'+d+'" aria-label="'+esc(dateFmt(d,{weekday:'long',day:'numeric',month:'long'}))+'" aria-pressed="'+(activeDate===d)+'"><small>'+dateFmt(d,{weekday:'short'})+'</small><b>'+dateFmt(d,{day:'numeric'})+'</b><small>'+dateFmt(d,{month:'short'})+'</small></button>').join('')+'</div>'}
@@ -770,7 +770,7 @@ function mapFrameMain(){
 function mountOnlineMap(){const frame=document.getElementById('onlineMapFrame');if(!frame||onlineFrame===frame)return;clearOnlineMap();onlineFrame=frame;
  const css='html,body,#map{height:100%;margin:0;width:100%;overflow:hidden}body{background:#e8ebe1;font:14px system-ui}#map{position:absolute;inset:0}.pin{display:grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border:2px solid white;border-radius:20px;background:#ac3041;color:white;font:700 12px system-ui;cursor:pointer;box-shadow:0 2px 6px #0005}.pin.reservation{background:#28543d}.maplibregl-popup-content{font:600 13px system-ui;color:#172a20}.maplibregl-ctrl-attrib{font-size:10px}';
  const closeScript='</'+'script>';
- frame.srcdoc='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css"><style>'+css+'</style></head><body><div id="map" aria-label="Map"></div><script src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js">'+closeScript+'<script>('+mapFrameMain.toString()+')();'+closeScript+'</body></html>';
+ frame.srcdoc='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css" integrity="sha256-eSrJl9z2rm9kPrTi3uRjDIXnBWUmvY+4X/6Dxn1sQbQ=" crossorigin="anonymous"><style>'+css+'</style></head><body><div id="map" aria-label="Map"></div><script src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js" integrity="sha256-taNOaTD/k327ue7IiSz/uAukc8zoiuXKjEZUQy9fDrw=" crossorigin="anonymous">'+closeScript+'<script>('+mapFrameMain.toString()+')();'+closeScript+'</body></html>';
  onlineTimer=setTimeout(()=>{if(onlineFrame===frame)onlineMapFallback()},22000);
 }
 function onlineMapFallback(){if(page!=='map'||!mapOnline)return;mapOnline=false;clearOnlineMap();render();toast('Harta online nu este disponibilă acum. Poți încerca din nou.')}
@@ -778,7 +778,7 @@ window.addEventListener('message',e=>{if(!onlineFrame||e.source!==onlineFrame.co
 
 function drawMap(){const canvas=document.getElementById('mapCanvas');if(!canvas)return;let rect=canvas.getBoundingClientRect(),w=rect.width,h=rect.height,dpr=devicePixelRatio||1;canvas.width=w*dpr;canvas.height=h*dpr;let ctx=canvas.getContext('2d');ctx.scale(dpr,dpr);ctx.fillStyle='#e7e9df';ctx.fillRect(0,0,w,h);ctx.strokeStyle='#d2d7ca';ctx.lineWidth=1;for(let i=0;i<w;i+=35){ctx.beginPath();ctx.moveTo(i,0);ctx.lineTo(i,h);ctx.stroke()}for(let i=0;i<h;i+=35){ctx.beginPath();ctx.moveTo(0,i);ctx.lineTo(w,i);ctx.stroke()}let routePts=points(),pts=[...routePts,...mapReservationPoints()];if(!pts.length){ctx.fillStyle='#73796f';ctx.textAlign='center';ctx.font='13px sans-serif';ctx.fillText('Adaugă coordonate pentru a afișa puncte',w/2,h/2);return}let lats=pts.map(p=>+p.lat),lons=pts.map(p=>+p.lon),lat=(Math.max(...lats)+Math.min(...lats))/2,lon=(Math.max(...lons)+Math.min(...lons))/2,cos=Math.cos(lat*Math.PI/180),dx=Math.max(.001,(Math.max(...lons)-Math.min(...lons))*cos),dy=Math.max(.001,Math.max(...lats)-Math.min(...lats)),s=Math.min((w-65)/dx,(h-70)/dy);let positions=pts.map(p=>[w/2+(p.lon-lon)*cos*s,h/2-(p.lat-lat)*s]);ctx.strokeStyle='#a94a58';ctx.lineWidth=2;ctx.setLineDash([6,6]);ctx.beginPath();positions.slice(0,routePts.length).forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));if(mapMode!=='saved'&&routePts.length>1)ctx.stroke();ctx.setLineDash([]);positions.forEach(([x,y],i)=>{ctx.beginPath();ctx.arc(x,y,13,0,Math.PI*2);ctx.fillStyle=i<routePts.length?'#ac3041':'#28543d';ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='#fff';ctx.font='bold 11px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(i<routePts.length?i+1:pts[i].airport?'✈':'R',x,y)});ctx.fillStyle='#526053';ctx.font='bold 13px sans-serif';ctx.textAlign='right';ctx.fillText('N ↑',w-13,19);ctx.textAlign='left';ctx.font='11px sans-serif';ctx.fillText('Schemă offline',12,h-13)}
 function totals(){let base=records('budget').reduce((s,b)=>s+budgetValue(b),0),transport=records('transports').reduce((s,t)=>s+Number(t.cost||0)*people(),0),res=records('reservations').reduce((s,r)=>s+reservationValue(r,'cost'),0),paid=records('reservations').reduce((s,r)=>s+reservationValue(r,'paid'),0)+records('budget').filter(b=>b.status==='done').reduce((s,b)=>s+budgetValue(b),0);return {base,transport,res,paid,total:base+transport+res}}
-function budgetPage(){let t=totals(),target=targetValue(),member=identity().role==='member',personal=records('budget').filter(b=>b.memberId===identity().member?.id).reduce((n,b)=>n+budgetValue(b),0);return pagehead('Buget',contextName()+' · JPY și echivalent orientativ în EUR.',button('Adaugă','data-add="budget"','plus','primary'))+'<div class="grid cols3"><div class="panel"><small>'+(identity().role==='member'?'Costuri vizibile · ':'Total familie · ')+contextName()+'</small><div class="big">'+jpy(t.total)+'</div><p class="muted">≈ '+convert(t.total)+'</p></div><div class="panel"><small>'+(member?'Cheltuielile mele':'Medie / persoană')+'</small><div class="big">'+jpy(member?personal:t.total/people())+'</div><p class="muted">≈ '+convert(member?personal:t.total/people())+'</p></div><div class="panel"><small>Plăți înregistrate</small><div class="big">'+jpy(t.paid)+'</div><p class="muted">≈ '+convert(t.paid)+'</p></div></div>'+section('Curs valutar')+'<div class="panel flex between wrap"><div><h3>1 EUR = '+number(db.rate,4)+' JPY</h3><small>1 EUR = '+number(FX_REFERENCE.RON,4)+' RON · '+number(FX_REFERENCE.USD,4)+' USD</small><br><small>Referință BCE · '+esc(db.rateDate)+' · orientativ, nu live</small></div>'+button('Modifică','data-action="rate"','edit')+'</div>'+section('Estimări și cheltuieli')+'<div class="panel">'+records('budget').map(b=>'<div class="moneyrow"><div class="grow"><h3>'+esc(b.title)+'</h3><p class="muted">'+esc(b.category)+' · '+esc(memberName(b))+' · '+jpy(b.cost)+' × '+b.qty+(b.scope==='per'&&!b.memberId?' × '+people():'')+'</p>'+scopeLabel(b)+badge(b.status)+'</div><div><strong>'+jpy(budgetValue(b))+'</strong><small>≈ '+convert(budgetValue(b))+'</small></div>'+actions('budget',b)+'</div>').join('')+'<div class="moneyrow"><div><h3>Transferuri între orașe</h3><small>Preluate din Transport</small></div><div><strong>'+jpy(t.transport)+'</strong><small>≈ '+convert(t.transport)+'</small></div><button class="iconbtn" data-nav="transport" aria-label="Vezi transport">'+ico('arrow')+'</button></div><div class="moneyrow"><div><h3>Rezervări cu cost introdus</h3><small>Preluate din Rezervări</small></div><div><strong>'+jpy(t.res)+'</strong><small>≈ '+convert(t.res)+'</small></div><button class="iconbtn" data-nav="reservations" aria-label="Vezi rezervări">'+ico('arrow')+'</button></div></div>'+(!member?section('Ținta de buget')+'<div class="panel"><div class="flex between"><div><h3>'+(target>0?eur(target)+' / persoană':'Țintă neconfigurată')+'</h3><small>'+(target>0?contextName()+': '+eur(target*people()):'Setează o limită orientativă')+'</small></div>'+button('Modifică','data-action="target"','edit')+'</div>'+(target>0?'<div class="progress"><span style="width:'+Math.min(100,t.total/db.rate/(target*people())*100)+'%"></span></div><small>'+number(t.total/db.rate/(target*people())*100,1)+'% din țintă · doar sumele introduse</small>':'')+'</div>':'')+section('Observație')+notice(identity().role==='member'?'Sunt incluse cheltuielile tale și costurile comune ale familiei; cheltuielile personale ale altor membri nu sunt vizibile.':'Sunt incluse doar costurile familiei tale. Nu dubla aceeași plată în Rezervări și Buget.')+notice('Totalul include doar sumele introduse. Rezervările fără preț nu sunt incluse. Nu sunt aplicate diferențe automate pentru copii.')}
+function budgetPage(){let t=totals(),target=targetValue(),member=identity().role==='member',personal=records('budget').filter(b=>b.memberId===identity().member?.id).reduce((n,b)=>n+budgetValue(b),0);return pagehead('Buget',contextName()+' · JPY și echivalent orientativ în EUR.',button('Adaugă','data-add="budget"','plus','primary'))+'<div class="grid cols3"><div class="panel"><small>'+(identity().role==='member'?'Costuri vizibile · ':'Total familie · ')+contextName()+'</small><div class="big">'+jpy(t.total)+'</div><p class="muted">≈ '+convert(t.total)+'</p></div><div class="panel"><small>'+(member?'Cheltuielile mele':'Medie / persoană')+'</small><div class="big">'+jpy(member?personal:t.total/people())+'</div><p class="muted">≈ '+convert(member?personal:t.total/people())+'</p></div><div class="panel"><small>Plăți înregistrate</small><div class="big">'+jpy(t.paid)+'</div><p class="muted">≈ '+convert(t.paid)+'</p></div></div>'+section('Curs valutar')+'<div class="panel flex between wrap"><div><h3>1 EUR = '+number(db.rate,4)+' JPY</h3><small>1 EUR = '+number(FX_REFERENCE.RON,4)+' RON · '+number(FX_REFERENCE.USD,4)+' USD</small><br><small>Referință BCE · '+esc(db.rateDate)+' · orientativ, nu live</small></div>'+button('Modifică','data-action="rate"','edit')+'</div>'+section('Estimări și cheltuieli')+'<div class="panel">'+records('budget').map(b=>'<div class="moneyrow"><div class="grow"><h3>'+esc(b.title)+'</h3><p class="muted">'+esc(b.category)+' · '+esc(memberName(b))+' · '+jpy(b.cost)+' × '+esc(number(b.qty,0))+(b.scope==='per'&&!b.memberId?' × '+people():'')+'</p>'+scopeLabel(b)+badge(b.status)+'</div><div><strong>'+jpy(budgetValue(b))+'</strong><small>≈ '+convert(budgetValue(b))+'</small></div>'+actions('budget',b)+'</div>').join('')+'<div class="moneyrow"><div><h3>Transferuri între orașe</h3><small>Preluate din Transport</small></div><div><strong>'+jpy(t.transport)+'</strong><small>≈ '+convert(t.transport)+'</small></div><button class="iconbtn" data-nav="transport" aria-label="Vezi transport">'+ico('arrow')+'</button></div><div class="moneyrow"><div><h3>Rezervări cu cost introdus</h3><small>Preluate din Rezervări</small></div><div><strong>'+jpy(t.res)+'</strong><small>≈ '+convert(t.res)+'</small></div><button class="iconbtn" data-nav="reservations" aria-label="Vezi rezervări">'+ico('arrow')+'</button></div></div>'+(!member?section('Ținta de buget')+'<div class="panel"><div class="flex between"><div><h3>'+(target>0?eur(target)+' / persoană':'Țintă neconfigurată')+'</h3><small>'+(target>0?contextName()+': '+eur(target*people()):'Setează o limită orientativă')+'</small></div>'+button('Modifică','data-action="target"','edit')+'</div>'+(target>0?'<div class="progress"><span style="width:'+Math.min(100,t.total/db.rate/(target*people())*100)+'%"></span></div><small>'+number(t.total/db.rate/(target*people())*100,1)+'% din țintă · doar sumele introduse</small>':'')+'</div>':'')+section('Observație')+notice(identity().role==='member'?'Sunt incluse cheltuielile tale și costurile comune ale familiei; cheltuielile personale ale altor membri nu sunt vizibile.':'Sunt incluse doar costurile familiei tale. Nu dubla aceeași plată în Rezervări și Buget.')+notice('Totalul include doar sumele introduse. Rezervările fără preț nu sunt incluse. Nu sunt aplicate diferențe automate pentru copii.')}
 function settings(){const f=family(),who=identity();return pagehead('Setări','Cont autentificat și preferințe.',button('Deconectare','data-action="signout"','x'))+'<div class="grid cols2 settings-grid"><div class="panel"><div class="family-title-row"><h2>'+esc(f.name)+'</h2>'+(canFamilyAdmin()?iconbutton('data-action="family-name"','edit','Modifică denumirea familiei'):'')+'</div><small>'+esc(who.role!=='member'?'Administrator familie':'Membru')+'</small><div class="family-list">'+f.members.map((m,i)=>'<div class="family-member"><div class="family-avatar">'+ico('users')+'</div><div class="grow"><strong>'+esc(m.name)+'</strong><small style="display:block">'+esc(m.type==='adult'?'Adult':m.type==='child'?'Copil':'Tip necompletat')+'</small></div>'+(canFamilyAdmin()?iconbutton('data-action="member-edit" data-id="'+esc(m.id)+'"','edit','Modifică membru'):'')+'</div>').join('')+'</div><p class="muted">Invitațiile și accesul se gestionează prin MyAppsAdmin.</p></div><div class="panel"><h2>Preferințe</h2><div class="settings-item flex between wrap theme-settings"><div><h3>Tema</h3></div><div class="scope-switch theme-switch" role="group" aria-label="Tema aplicației" style="--scope-index:'+(db.theme==='dark'?1:0)+'"><button type="button" data-theme-choice="light" aria-pressed="'+(db.theme==='light')+'">'+ico('sun')+' Light</button><button type="button" data-theme-choice="dark" aria-pressed="'+(db.theme==='dark')+'">'+ico('moon')+' Dark</button></div></div></div></div>'+section('Despre')+'<div class="panel about-copy"><p><strong>Japan 2027</strong> este aplicația din ecosistemul MyApps creată pentru vacanța noastră în Japonia, din 26 iunie până pe 10 iulie 2027.</p><p>Proiectul a început pe 20 decembrie 2026. Traseul de referință: Tokyo – Kawaguchiko – Kyoto – Osaka.</p><p>Itinerarii pe zile, zboruri, cazări, transport, locuri de vizitat, restaurante, hartă și buget: organizare privată pentru fiecare familie, cu cheltuieli familiale și personale și acces prin contul MyApps.</p></div>'+section('Versiunea aplicației')+'<div class="panel version-card"><div><strong>Japan v'+APP_VERSION+'</strong><small id="versionStatus" aria-live="polite"></small></div><button class="btn primary" data-action="app-update" id="appUpdate" hidden>'+ico('download')+' Actualizează</button></div>'}
 
 function render(scroll=false){clearOnlineMap();document.documentElement.dataset.theme=db.theme;const favicon=document.getElementById('japan-favicon');favicon.href=db.theme==='dark'?favicon.dataset.dark:favicon.dataset.light;document.getElementById('theme-color').setAttribute('content',db.theme==='dark'?'#182b20':'#fffefa');document.getElementById('gear').innerHTML=ico('settings')+'<span class="update-dot" id="gearUpdateDot" hidden aria-hidden="true"></span>';if(page==='settings')document.getElementById('gear').setAttribute('aria-current','page');else document.getElementById('gear').removeAttribute('aria-current');document.getElementById('close').innerHTML=ico('x');const navEl=document.getElementById('nav');let ni=nav.findIndex(([k])=>k===page);navEl.style.setProperty('--nav-index',Math.max(0,ni));navEl.style.setProperty('--nav-visible',ni<0?0:1);navEl.innerHTML=nav.map(([k,i,l])=>'<button class="navbtn '+(page===k?'active':'')+'" data-nav="'+k+'" '+(page===k?'aria-current="page"':'')+'><span class="nav-icon">'+ico(i)+'</span><span>'+l+'</span></button>').join('');document.getElementById('main').innerHTML=({home,itinerary,reservations:reservationsPage,transport:transportPage,map:mapPage,budget:budgetPage,settings}[page]||home)()+version();document.getElementById('main').querySelectorAll('.tabs').forEach(group=>{const selected=group.querySelector('.tab.active');if(!selected||group.scrollWidth<=group.clientWidth)return;const a=selected.getBoundingClientRect(),b=group.getBoundingClientRect();if(a.right>b.right-5)group.scrollLeft+=a.right-b.right+5;else if(a.left<b.left+5)group.scrollLeft-=b.left+5-a.left});renderVersionStatus();if(scroll)window.scrollTo(0,0);if(page==='map')requestAnimationFrame(()=>{if(page==='map'){if(mapOnline)mountOnlineMap();else drawMap()}})}
@@ -793,7 +793,7 @@ const costfield=(label,name,value)=>field(label,name,value==null?'':String(value
 function parseAmount(value){const s=String(value??'').trim();if(!s)return null;if(!/^(?:\d+(?:[.,]\d{0,2})?|[.,]\d{1,2})$/.test(s))return NaN;const n=Number(s.replace(',','.'));return Number.isFinite(n)&&n>=0?n:NaN;}
 function openForm(kind,recordId=''){modalKind=kind==='food'?'reservations':kind;modalId=recordId;const recordKind=['activities','reservations','transports','budget'].includes(modalKind);let a=recordKind&&recordId?db[modalKind].find(x=>x.id===recordId):null;if(recordKind&&(recordId?!a||!canModify(modalKind,a):!canAdd(modalKind))){closeForm();toast('Nu ai acces la această modificare în perspectiva selectată.');return}if(kind==='rate'&&identity().role!=='general'||kind==='target'&&!canTarget()||['family-name','member'].includes(kind)&&!canFamilyAdmin()){closeForm();return}if(kind==='member'&&recordId)a=family().members.find(m=>m.id===recordId);let x=a||{city:activeCity,date:activeDate,from:activeDate,to:activeDate,category:'Altele',qty:1,scope:'per',status:'planned',type:kind==='food'?'food':kind==='activities'?'landmark':'hotel'};let title=recordId?'Modifică':'Adaugă',html='';
 if(modalKind==='activities'){title+=' activitate';html=field('Denumire','title',x.title,'text','required maxlength="160"')+formrow(select('Oraș','city',x.city,cityOpts.slice(1)),select('Tip','type',x.type,[['landmark','Activitate'],['food','Restaurant'],['hotel','Cazare'],['train','Transport'],['plane','Zbor'],['pin','Altele']]))+formrow(field('Data','date',x.date,'date','required'),field('Ora','time',x.time,'time'))+formrow(select('Stare','status',x.status,statusOpts),costfield('Cost JPY / persoană','cost',x.cost))+formrow(field('Latitudine (opțional)','lat',x.lat,'number','step="any" min="-90" max="90"'),field('Longitudine (opțional)','lon',x.lon,'number','step="any" min="-180" max="180"'))+area('Notițe / adresă / link','note',x.note)}
-else if(modalKind==='reservations'){title+=' rezervare';html=field('Denumire','title',x.title,'text','required maxlength="160"')+select('Tip','type',x.type,typeOpts)+reservationCityField(x)+formrow(field('De la','from',x.from,'date','required'),field('Până la','to',x.to,'date'))+field('Ora locală','time',x.time,'time')+field('Rută / segment','route',x.route)+field('Cod de rezervare','code',x.code)+select('Monedă','currency',currencyOf(x),CURRENCIES)+formrow(costfield('Cost total familie','cost',x.cost),costfield('Achitat','paid',x.paid),'formrow-compact')+field('Anulare gratuită până la','cancel',x.cancel,'date')+field('Adresă publică / nume locație','address',x.address||knownHotel(x)?.address||'','text','maxlength="200" placeholder="Ex. hotel, stradă, număr"')+'<small style="display:block;margin-bottom:12px">Poziția se caută la salvare prin Photon (doar adresa publică sau denumirea locului și orașul; fără cod, notițe ori costuri). Pentru zbor, folosește ruta cu coduri IATA, ex. IST → NRT.</small>'+formrow(field('Latitudine (opțional)','lat',x.lat,'number','step="any" min="-90" max="90"'),field('Longitudine (opțional)','lon',x.lon,'number','step="any" min="-180" max="180"'))+area('Notițe / link document','note',x.note)}
+else if(modalKind==='reservations'){title+=' rezervare';html=field('Denumire','title',x.title,'text','required maxlength="160"')+select('Tip','type',x.type,typeOpts)+reservationCityField(x)+formrow(field('De la','from',x.from,'date','required'),field('Până la','to',x.to,'date'))+field('Ora locală','time',x.time,'time')+field('Rută / segment','route',x.route)+select('Monedă','currency',currencyOf(x),CURRENCIES)+formrow(costfield('Cost total familie','cost',x.cost),costfield('Achitat','paid',x.paid),'formrow-compact')+field('Anulare gratuită până la','cancel',x.cancel,'date')+field('Adresă publică / nume locație','address',x.address||knownHotel(x)?.address||'','text','maxlength="200" placeholder="Ex. hotel, stradă, număr"')+'<small style="display:block;margin-bottom:12px">Poziția se caută la salvare prin Photon (doar adresa publică sau denumirea locului și orașul; fără cod, notițe ori costuri). Pentru zbor, folosește ruta cu coduri IATA, ex. IST → NRT.</small>'+formrow(field('Latitudine (opțional)','lat',x.lat,'number','step="any" min="-90" max="90"'),field('Longitudine (opțional)','lon',x.lon,'number','step="any" min="-180" max="180"'))+area('Notițe / link document','note',x.note)}
 else if(modalKind==='transports'){title+=' transfer';html=field('Rută','title',x.title,'text','required maxlength="160"')+formrow(field('Data','date',x.date,'date','required'),field('Ora locală','time',x.time,'time'))+select('Oraș','city',x.city,cityOpts)+formrow(field('Mijloc de transport','mode',x.mode),costfield('Cost JPY / persoană','cost',x.cost))+select('Stare','status',x.status,statusOpts)+area('Notițe / rezervare','note',x.note)}
 else if(modalKind==='budget'){title+=' cheltuială';html=field('Denumire','title',x.title,'text','required maxlength="160"')+select('Categorie','category',x.category,['Mâncare','Transport local','Cazare','Zboruri','Activități','Cumpărături','Altele'].map(k=>[k,k]))+formrow(costfield('Cost unitar JPY','cost',x.cost),field('Cantitate / zile','qty',x.qty,'number','min="1" step="1" required'))+(identity().role==='member'?'<input type="hidden" name="scope" value="group">'+select('Stare','status',x.status,statusOpts):formrow(select('Aplică la','scope',x.scope,[['per','Per persoană'],['group','Total pentru selecție']]),select('Stare','status',x.status,statusOpts)))+area('Notițe','note',x.note)}
 else if(kind==='family-name'){title='Denumirea familiei';html=field('Nume familie','name',family().name,'text','required maxlength="60"')}
@@ -829,7 +829,7 @@ document.getElementById('form').addEventListener('submit',async e=>{e.preventDef
  }else{x.geoSource='airport';x.geoLabel=''}
 
 }
-if(kind==='family-name'||kind==='member'){if(!canFamilyAdmin())return;const m=kind==='member'?remote.members.find(m=>m.slug===modalId):null;if(kind==='member'&&!m)return;const args={p_member:m?.id||null,p_name:x.name.trim(),p_type:m?x.type:null,p_age:m&&x.age!==''&&x.age!=null?Number(x.age):null};if(!args.p_name){toast('Completează numele.');return}closeForm();void saveRoster(args);return}
+if(kind==='budget'&&(!Number.isSafeInteger(x.qty)||x.qty<1)){toast('Cantitatea trebuie să fie un număr întreg pozitiv.');return}if(kind==='family-name'||kind==='member'){if(!canFamilyAdmin())return;const m=kind==='member'?remote.members.find(m=>m.slug===modalId):null;if(kind==='member'&&!m)return;const args={p_member:m?.id||null,p_name:x.name.trim(),p_type:m?x.type:null,p_age:m&&x.age!==''&&x.age!=null?Number(x.age):null};if(!args.p_name){toast('Completează numele.');return}closeForm();void saveRoster(args);return}
 else if(kind==='target'){if(!canTarget())return;family().target=x.target}
 else if(kind==='rate'){if(identity().role!=='general')return;Object.assign(db,x)}
 else if(kind==='group')return;
@@ -874,7 +874,7 @@ async function applyAppUpdate(){
  try{if(!await updateAppIfAvailable())toast(versionCheckFailed?'Nu am putut verifica versiunea.':'Aplicația este la zi.')}
  finally{refreshing=false;indicator.classList.remove('visible','loading');renderVersionStatus()}
 }
-const REFRESH_STATE_KEY='japan-refresh-state-v1';
+const REFRESH_STATE_KEY='japan-refresh-state-v2';
 function newerAppVersion(version){if(!/^\d+\.\d+\.\d+$/.test(version||''))return false;const a=version.split('.').map(Number),b=APP_VERSION.split('.').map(Number);for(let i=0;i<3;i++){if(a[i]!==b[i])return a[i]>b[i]}return false}
 function resetPull(){pullStart=null;pullDistance=0;pullTracking=false;if(!refreshing)document.getElementById('refreshIndicator').classList.remove('visible')}
 async function requestVersion(){
@@ -900,7 +900,7 @@ window.addEventListener('online',()=>{if(!authSession&&readStoredSession()&&docu
 setInterval(()=>{if(!document.hidden)checkVersion()},300000);
 function takeRefreshState(){
  try{const raw=sessionStorage.getItem(REFRESH_STATE_KEY);sessionStorage.removeItem(REFRESH_STATE_KEY);if(!raw)return null;const state=JSON.parse(raw);
- if(!state.auth?.access_token||!state.auth?.refresh_token||!Number.isFinite(state.savedAt)||Date.now()-state.savedAt>120000||Date.now()<state.savedAt)return null;
+ if(!Number.isFinite(state.savedAt)||Date.now()-state.savedAt>120000||Date.now()<state.savedAt)return null;
  return state}catch{return null}
 }
 function restoreRefreshView(state){
@@ -915,7 +915,7 @@ async function updateAppIfAvailable(){
  if(!authSession||epoch!==authEpoch||syncBusy||modalKind||!remote)return true;
  if(!version){if(latestVersion&&versionCheckFailed){toast('Versiunea nu a putut fi verificată. Reîncearcă.');return true}return false}
  // Restore the active view after updating. Authentication tokens remain in the app-scoped storage, not URLs.
- try{sessionStorage.setItem(REFRESH_STATE_KEY,JSON.stringify({auth:{access_token:authSession.access_token,refresh_token:authSession.refresh_token,expires_at:authSession.expires_at,session_id:sessionIdentity(authSession)},page,activeCity,activeDate,itineraryMode,resFilter,savedAt:Date.now()}))}
+ try{if(!saveStoredSession())throw Error('Storage unavailable');sessionStorage.setItem(REFRESH_STATE_KEY,JSON.stringify({page,activeCity,activeDate,itineraryMode,resFilter,savedAt:Date.now()}))}
  catch{if(!confirm('Actualizarea necesită reconectarea. Continui?'))return true}
  const target=new URL(location.href);target.searchParams.set('_app',version);target.searchParams.set('_reload',Date.now());target.searchParams.delete('_updateCheck');
  document.getElementById('refreshIndicator').textContent='Se încarcă noua versiune…';
@@ -956,32 +956,33 @@ document.addEventListener('touchend',()=>{const ready=pullTracking&&pullDistance
 document.addEventListener('touchcancel',resetPull,{passive:true});
 const SUPABASE_URL='https://radskybbymadavveatzn.supabase.co',SUPABASE_KEY='sb_publishable_VJh0qSiBA0OIcG7YqnLyjA_-YwiTlMT';
 let authSession=null,remote=null,confirmedDb=null,syncBusy=false,authEpoch=0,sessionRefreshPromise=null,persistentSessionAllowed=false,resumingSession=false;
-const AUTH_STORAGE_KEY='japan-auth-v1';
+const AUTH_STORAGE_KEY='japan-auth-v2';const SESSION_IDLE_MS=30*60*1000,SESSION_MAX_MS=8*60*60*1000;let sessionStarted=0,lastActivity=0,lastSessionSave=0;
 function sessionIdentity(session){
  if(session?.session_id)return session.session_id;
  try{const p=session.access_token.split('.')[1].replace(/-/g,'+').replace(/_/g,'/');return JSON.parse(atob(p)).session_id||null}catch{return null}
 }
 function validSession(s){return !!(s&&typeof s.access_token==='string'&&s.access_token&&typeof s.refresh_token==='string'&&s.refresh_token)}
-function readStoredSession(){
- try{const s=JSON.parse(localStorage.getItem(AUTH_STORAGE_KEY)||'null');return validSession(s)?s:null}catch{return null}
-}
-function saveStoredSession(){
- if(!persistentSessionAllowed||!validSession(authSession))return false;
- try{localStorage.setItem(AUTH_STORAGE_KEY,JSON.stringify({access_token:authSession.access_token,refresh_token:authSession.refresh_token,expires_at:authSession.expires_at,session_id:sessionIdentity(authSession)}));return true}catch{return false}
-}
-function clearStoredSession(){try{localStorage.removeItem(AUTH_STORAGE_KEY)}catch{}}
+function sessionWindowValid(start,last,now=Date.now()){return Number.isFinite(start)&&Number.isFinite(last)&&start>0&&last>=start&&now>=last&&now-start<SESSION_MAX_MS&&now-last<SESSION_IDLE_MS}
+function clearLegacySession(){try{localStorage.removeItem('japan-auth-v1');localStorage.removeItem(AUTH_STORAGE_KEY)}catch{}try{sessionStorage.removeItem('japan-auth-v1');sessionStorage.removeItem('japan-refresh-state-v1')}catch{}}
+function readStoredSession(){try{const s=JSON.parse(sessionStorage.getItem(AUTH_STORAGE_KEY)||'null');if(validSession(s)&&sessionWindowValid(s.startedAt,s.lastActivity))return s;sessionStorage.removeItem(AUTH_STORAGE_KEY);if(validSession(s))void request('/auth/v1/logout?scope=local',{},s.access_token).catch(()=>{});return null}catch{return null}}
+function saveStoredSession(){if(!persistentSessionAllowed||!validSession(authSession)||!sessionWindowValid(sessionStarted,lastActivity))return false;
+ try{sessionStorage.setItem(AUTH_STORAGE_KEY,JSON.stringify({access_token:authSession.access_token,refresh_token:authSession.refresh_token,expires_at:authSession.expires_at,session_id:sessionIdentity(authSession),startedAt:sessionStarted,lastActivity}));lastSessionSave=Date.now();return true}catch{return false}}
+function clearStoredSession(){try{sessionStorage.removeItem(AUTH_STORAGE_KEY);sessionStorage.removeItem(REFRESH_STATE_KEY)}catch{}clearLegacySession()}
+function startSessionClock(){sessionStarted=lastActivity=Date.now();lastSessionSave=0}
+function expireJapan(){const token=authSession?.access_token;showLogin('Sesiunea s-a închis din motive de securitate. Conectează-te din nou.');if(token)void request('/auth/v1/logout?scope=local',{},token).catch(()=>{})}
+function sessionAlive(){if(!authSession)return false;if(!sessionWindowValid(sessionStarted,lastActivity)){expireJapan();return false}return true}
+function noteActivity(e){if(!e.isTrusted||document.hidden||!authSession||!sessionAlive())return;lastActivity=Date.now();if(Date.now()-lastSessionSave>=10000)saveStoredSession()}
+for(const event of ['pointerdown','keydown','touchstart','wheel'])document.addEventListener(event,noteActivity,{passive:true,capture:true});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if(authSession)saveStoredSession()}else if(authSession)sessionAlive()});
+window.addEventListener('pageshow',()=>{if(authSession)sessionAlive()});
+setInterval(()=>{if(authSession)sessionAlive()},15000);
 function sessionRejected(e){return [400,401,403].includes(e?.status)}
-window.addEventListener('storage',e=>{
- if(e.key!==AUTH_STORAGE_KEY||!persistentSessionAllowed||!authSession)return;
- const next=readStoredSession(),currentId=sessionIdentity(authSession);
- if(!next||(currentId&&sessionIdentity(next)!==currentId)){showLogin('Sesiunea s-a schimbat. Redeschide aplicația pentru a continua.',true);return}
- if(currentId&&sessionIdentity(next)===currentId)authSession=next;
-});
+
 const recordKinds=['activities','places','reservations','transports','budget'];
 const loginEl=()=>document.getElementById('japan-login');
 const setLoginMessage=s=>{document.getElementById('japan-login-message').textContent=s};
 function showLogin(message='',keepStored=false){
- if(!keepStored)clearStoredSession();persistentSessionAllowed=false;authEpoch++;authSession=null;remote=null;confirmedDb=null;db=structuredClone(initial);CITIES=[];cityOpts=[];
+ if(!keepStored)clearStoredSession();persistentSessionAllowed=false;authEpoch++;authSession=null;syncBusy=false;sessionStarted=lastActivity=lastSessionSave=0;clearOnlineMap();geoCache.clear();remote=null;confirmedDb=null;db=structuredClone(initial);CITIES=[];cityOpts=[];
  document.getElementById('main').innerHTML='';document.getElementById('nav').innerHTML='';
  document.getElementById('japan-brand').disabled=true;document.body.classList.add('auth-pending');document.body.classList.remove('syncing');
  closeForm();document.getElementById('japan-password').value='';document.getElementById('japan-auth-form').hidden=false;document.getElementById('japan-auth-form').style.display='';document.getElementById('japan-setup-form')?.remove();loginEl().hidden=false;setLoginMessage(message)
@@ -989,20 +990,20 @@ function showLogin(message='',keepStored=false){
 async function request(path,body,token,method='POST'){
  const headers={'apikey':SUPABASE_KEY,'Content-Type':'application/json'};
  if(token)headers.Authorization='Bearer '+token;
- const response=await fetch(SUPABASE_URL+path,{method,headers,body:JSON.stringify(body??{}),cache:'no-store'});
+ const response=await fetch(SUPABASE_URL+path,{method,headers,body:JSON.stringify(body??{}),cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});
  if(!response.ok){const e=new Error('HTTP '+response.status);e.status=response.status;throw e}
  const str=await response.text();return str?JSON.parse(str):null
 }
 async function refreshSession(){
- if(!authSession?.refresh_token)throw Error('Sesiune expirată');
+ if(!sessionAlive()||!authSession?.refresh_token)throw Error('Sesiune expirată');
  if(sessionRefreshPromise)return sessionRefreshPromise;
  const epoch=authEpoch,token=authSession.refresh_token,sid=sessionIdentity(authSession);
  const refresh=async()=>{
-  if(epoch!==authEpoch||!authSession)throw Error('Sesiune schimbată');
+  if(epoch!==authEpoch||!sessionAlive())throw Error('Sesiune schimbată');
   const stored=persistentSessionAllowed?readStoredSession():null;
   if(stored&&sid&&sessionIdentity(stored)===sid&&stored.refresh_token!==token){authSession=stored;return}
   const next=await request('/auth/v1/token?grant_type=refresh_token',{refresh_token:authSession.refresh_token});
-  if(epoch!==authEpoch)throw Error('Sesiune schimbată');
+  if(epoch!==authEpoch||!sessionAlive())throw Error('Sesiune schimbată');
   if(!validSession(next))throw Error('Sesiune invalidă');
   authSession=next;saveStoredSession();
  };
@@ -1012,10 +1013,11 @@ async function refreshSession(){
  finally{if(sessionRefreshPromise===promise)sessionRefreshPromise=null}
 }
 async function rpc(name,args={}){
- if(!authSession)throw Error('Not authenticated');
- if(authSession.expires_at&&authSession.expires_at*1000<Date.now()+30000)await refreshSession();
+ const epoch=authEpoch;
+ if(!sessionAlive())throw Error('Not authenticated');
+ if(authSession.expires_at&&authSession.expires_at*1000<Date.now()+30000)await refreshSession();if(epoch!==authEpoch||!sessionAlive())throw Error('Sesiune expirată');
  try{return await request('/rest/v1/rpc/'+name,args,authSession.access_token)}
- catch(e){if(e.status!==401)throw e;await refreshSession();return request('/rest/v1/rpc/'+name,args,authSession.access_token)}
+ catch(e){if(e.status!==401||epoch!==authEpoch||!sessionAlive())throw e;await refreshSession();if(epoch!==authEpoch||!sessionAlive())throw Error('Sesiune expirată');return request('/rest/v1/rpc/'+name,args,authSession.access_token)}
 }
 const CITY_VISUALS={Tokyo:{kanji:'東京',center:[35.68,139.76]},Kawaguchiko:{kanji:'河口湖',center:[35.51,138.76]},Kyoto:{kanji:'京都',center:[35.01,135.76]},Osaka:{kanji:'大阪',center:[34.69,135.50]}};
 function adaptState(s){
@@ -1033,14 +1035,14 @@ function adaptState(s){
 }
 async function loadRemote(){
  const epoch=authEpoch,s=await rpc('japan_get_state');
- if(epoch!==authEpoch)return false;
+ if(epoch!==authEpoch||!sessionAlive())return false;
  if(!s?.membership){showLogin('Cont autentificat, dar accesul Japan nu este încă activat. Cere administratorului să te asocieze unei familii.');return false}
  remote=s;db=adaptState(s);confirmedDb=structuredClone(db);
  persistentSessionAllowed=true;saveStoredSession();
  document.getElementById('japan-brand').disabled=false;document.body.classList.remove('auth-pending');loginEl().hidden=true;render();void checkVersion();return true
 }
 function currentIdentity(){const m=remote?.membership, f=remote?.families.find(x=>x.id===m?.family_id), item=db.families.find(x=>x.id===f?.slug);return {role:m?.role||'none',family:item,member:db.families.find(x=>x.id===f?.slug)?.members.find(x=>x.id===remote?.members.find(v=>v.id===m?.member_id)?.slug)||null}}
-function payloadOf(x){const {id,title,city,familyId,memberId,_revision,...rest}=x;return rest}
+function payloadOf(x){const {id,title,city,familyId,memberId,_revision,code,...rest}=x;return rest}
 function comparable(x){if(!x)return '';const sorted=o=>o&&typeof o==='object'?(Array.isArray(o)?o.map(sorted):Object.fromEntries(Object.keys(o).sort().map(k=>[k,sorted(o[k])]))):o;return JSON.stringify(sorted({title:x.title,city:x.city||'',familyId:x.familyId||null,memberId:x.memberId||null,payload:payloadOf(x)}))}
 function recordArgs(kind,action,rec,old){
  const f=remote.families.find(x=>x.slug===rec.familyId),m=remote.members.find(x=>x.slug===rec.memberId);
@@ -1049,10 +1051,10 @@ function recordArgs(kind,action,rec,old){
 }
 async function saveRoster(args){
  if(!authSession||syncBusy||!canFamilyAdmin())return;
- syncBusy=true;document.body.classList.add('syncing');
- try{await rpc('japan_update_roster',args);if(await loadRemote())toast('Familie actualizată.')}
- catch{toast('Modificarea nu a putut fi salvată.')}
- finally{syncBusy=false;document.body.classList.remove('syncing')}
+ const epoch=authEpoch;syncBusy=true;document.body.classList.add('syncing');
+ try{await rpc('japan_update_roster',args);if(epoch===authEpoch&&await loadRemote())toast('Familie actualizată.')}
+ catch{if(epoch===authEpoch)toast('Modificarea nu a putut fi salvată.')}
+ finally{if(epoch===authEpoch){syncBusy=false;document.body.classList.remove('syncing')}}
 }
 async function persistRemote(){
  if(!remote||!confirmedDb||syncBusy){if(confirmedDb){db=structuredClone(confirmedDb);render()}return}
@@ -1064,25 +1066,25 @@ async function persistRemote(){
   for(const [k,v] of before)if(!after.has(k))changes.push(recordArgs(kind,'delete',v,v))
  }
  if(!changes.length){confirmedDb.theme=snapshot.theme;return}
- syncBusy=true;document.body.classList.add('syncing');
- try{for(const args of changes)await rpc('japan_write_record',args);if(await loadRemote())toast('Salvat în cloud.')}
- catch{db=structuredClone(confirmedDb);try{await loadRemote()}catch{render()}toast('Salvarea nu a fost confirmată. Datele au fost reîncărcate sau restaurate la ultima versiune citită.')}
- finally{syncBusy=false;document.body.classList.remove('syncing')}
+ const epoch=authEpoch;syncBusy=true;document.body.classList.add('syncing');
+ try{for(const args of changes){if(epoch!==authEpoch)throw Error('Sesiune schimbată');await rpc('japan_write_record',args)}if(epoch===authEpoch&&await loadRemote())toast('Salvat în cloud.')}
+ catch{if(epoch!==authEpoch||!authSession||!confirmedDb)return;db=structuredClone(confirmedDb);try{await loadRemote()}catch{if(epoch===authEpoch&&authSession&&confirmedDb)render()}if(epoch===authEpoch)toast('Salvarea nu a fost confirmată. Datele au fost reîncărcate sau restaurate la ultima versiune citită.')}
+ finally{if(epoch===authEpoch){syncBusy=false;document.body.classList.remove('syncing')}}
 }
 async function resumeSavedSession(saved,view=null){
- if(!validSession(saved)||resumingSession)return;
- resumingSession=true;authEpoch++;const epoch=authEpoch;authSession=saved;persistentSessionAllowed=true;
+ if(!validSession(saved)||!sessionWindowValid(saved.startedAt,saved.lastActivity)||resumingSession)return;
+ resumingSession=true;authEpoch++;const epoch=authEpoch;authSession=saved;sessionStarted=saved.startedAt;lastActivity=saved.lastActivity;persistentSessionAllowed=true;
  if(view)restoreRefreshView(view);
  const form=document.getElementById('japan-auth-form');form.hidden=true;form.style.display='none';setLoginMessage('Se reia sesiunea…');
  try{await loadRemote()}
  catch(e){if(epoch===authEpoch)showLogin(sessionRejected(e)?'Sesiunea a expirat. Conectează-te din nou.':'Sesiunea este salvată. Verifică internetul și redeschide aplicația.',!sessionRejected(e))}
  finally{resumingSession=false}
 }
-async function bootJapan(){
+async function bootJapan(){clearLegacySession();
  document.getElementById('japan-auth-form').addEventListener('submit',async e=>{
   e.preventDefault();const button=document.getElementById('japan-signin');button.disabled=true;setLoginMessage('Se verifică accesul...');
   try{const email=document.getElementById('japan-email').value.trim(),password=document.getElementById('japan-password').value;
-   clearStoredSession();persistentSessionAllowed=false;authEpoch++;authSession=await request('/auth/v1/token?grant_type=password',{email,password});
+   clearStoredSession();persistentSessionAllowed=false;authEpoch++;authSession=await request('/auth/v1/token?grant_type=password',{email,password});startSessionClock();
    document.getElementById('japan-password').value='';await rpc('japan_accept_invite');await loadRemote();
   }catch{showLogin('Autentificarea nu a reușit. Verifică datele contului sau conexiunea.')}
   finally{button.disabled=false}
@@ -1095,17 +1097,15 @@ async function bootJapan(){
  if(access||refresh||linkError)history.replaceState(null,'',location.pathname+location.search);
  showLogin(linkError?'Linkul de acces nu mai este valid. Cere o invitație nouă.':'',!access&&!refresh);
  if(access&&refresh&&['invite','magiclink'].includes(type)){
-  authEpoch++;authSession={access_token:access,refresh_token:refresh};
+  authEpoch++;authSession={access_token:access,refresh_token:refresh};startSessionClock();
   setLoginMessage('Se verifică invitația…');
   try{
    if(type==='invite'){showPasswordSetup();return;}
    if(!await rpc('japan_accept_invite')){showLogin('Invitația nu este activă sau a expirat. Contactează administratorul.');return;}
    await loadRemote();
   }catch{showLogin('Linkul nu a putut fi validat. Contactează administratorul.')}
- }else if(!access&&!refresh&&!linkError&&(stored||handoff)){
-  const saved=stored||handoff.auth;
-  const view=handoff&&(!stored||stored.refresh_token===handoff.auth.refresh_token||sessionIdentity(stored)&&sessionIdentity(stored)===sessionIdentity(handoff.auth))?handoff:null;
-  await resumeSavedSession(saved,view);
+ }else if(!access&&!refresh&&!linkError&&stored){
+  await resumeSavedSession(stored,handoff);
  }
 }
 function showPasswordSetup(){
