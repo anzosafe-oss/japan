@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Japan 2027</title>
-<meta name="app-version" content="0.4.1">
+<meta name="app-version" content="0.4.2">
 <meta name="japan-invite-support" content="1">
 <link rel="icon" id="japan-favicon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkphcGFuIOKAlCBUb3JpaSBmYXZpY29uIj48dGl0bGU+SmFwYW4g4oCUIFRvcmlpIGZhdmljb248L3RpdGxlPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjgiIGZpbGw9IiNGRkYzREQiLz48Y2lyY2xlIGN4PSI0NSIgY3k9IjEzIiByPSI3IiBmaWxsPSIjQzkyMzIwIi8+PHBhdGggZD0iTTYgMjIgUTMyIDMzIDU4IDIyIEw1MyAzMCBRMzIgMzUgMTEgMzAgWiBNMTYgMzFIMjFMMTkgNTVIMTRaIE00MyAzMUg0OEw1MCA1NUg0NVogTTEyIDM3SDUyVjQxSDEyWiIgZmlsbD0iIzIxNDUyRCIvPjwvc3ZnPgo=" data-dark="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkphcGFuIOKAlCBUb3JpaSBmYXZpY29uIGRhcmsiPjx0aXRsZT5KYXBhbiDigJQgVG9yaWkgZmF2aWNvbiBkYXJrPC90aXRsZT48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSI4IiBmaWxsPSIjMTgyQjIwIi8+PGNpcmNsZSBjeD0iNDUiIGN5PSIxMyIgcj0iNyIgZmlsbD0iI0YwNUM1MCIvPjxwYXRoIGQ9Ik02IDIyIFEzMiAzMyA1OCAyMiBMNTMgMzAgUTMyIDM1IDExIDMwIFogTTE2IDMxSDIxTDE5IDU1SDE0WiBNNDMgMzFINDhMNTAgNTVINDVaIE0xMiAzN0g1MlY0MUgxMloiIGZpbGw9IiNGRkYzREQiLz48L3N2Zz4K" data-light="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkphcGFuIOKAlCBUb3JpaSBmYXZpY29uIj48dGl0bGU+SmFwYW4g4oCUIFRvcmlpIGZhdmljb248L3RpdGxlPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjgiIGZpbGw9IiNGRkYzREQiLz48Y2lyY2xlIGN4PSI0NSIgY3k9IjEzIiByPSI3IiBmaWxsPSIjQzkyMzIwIi8+PHBhdGggZD0iTTYgMjIgUTMyIDMzIDU4IDIyIEw1MyAzMCBRMzIgMzUgMTEgMzAgWiBNMTYgMzFIMjFMMTkgNTVIMTRaIE00MyAzMUg0OEw1MCA1NUg0NVogTTEyIDM3SDUyVjQxSDEyWiIgZmlsbD0iIzIxNDUyRCIvPjwvc3ZnPgo=">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png"><link rel="manifest" href="./manifest.webmanifest">
@@ -205,26 +205,23 @@ button.stat:active,button.route-city:active{transform:scale(.98)}
 .auth-pending .bar .top-right,.auth-pending .scope-bar{display:none!important}
 .auth-pending .brand{pointer-events:none;opacity:1}
 .auth-pending .japan-login{padding-top:calc(24px + var(--login-bar) + env(safe-area-inset-top))}
-#japan-intro{display:none;position:fixed;inset:0;z-index:10000;overflow:hidden;overscroll-behavior:contain;touch-action:none;isolation:isolate}
-#japan-intro::before{content:"";position:absolute;inset:0;background:var(--bg);transition:opacity .72s cubic-bezier(.22,.61,.36,1)}
-.japan-intro-active #japan-intro{display:block}
-.japan-intro-active .bar .brand{visibility:hidden}
-.intro-logo{position:absolute;left:50%;top:50%;width:min(78vw,420px);height:auto;transform:translate(-50%,-50%);transform-origin:center;overflow:visible;will-change:transform;transition:transform .72s cubic-bezier(.22,.75,.22,1)}
+#japan-intro{display:none;position:fixed;inset:0;z-index:10000;overflow:hidden;overscroll-behavior:contain;touch-action:none;isolation:isolate;background:var(--bg)}
+.japan-intro-active #japan-intro{display:block;opacity:1}
+.japan-intro-active #japan-intro.reveal{opacity:0;transition:opacity .09s linear}
+.intro-logo{position:absolute;left:50%;top:50%;width:min(78vw,420px);height:auto;transform:translate(-50%,-50%);overflow:visible}
 .intro-gate{fill:var(--intro-torii);animation:intro-left .68s .12s cubic-bezier(.2,.8,.2,1) both}
 .intro-word{fill:var(--intro-word);animation:intro-right .68s .12s cubic-bezier(.2,.8,.2,1) both}
-.intro-sun{fill:var(--intro-red);transform-box:fill-box;transform-origin:center;animation:intro-bump .42s 1.12s cubic-bezier(.2,.8,.3,1) both}
+.intro-sun-art{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;display:block;shape-rendering:geometricPrecision}
+.intro-sun-art circle{fill:var(--intro-red)}
 .intro-digit{fill:var(--intro-word);animation:intro-digit .27s var(--digit-delay) ease-out both}
 .intro-digit-1{--digit-delay:.76s}
 .intro-digit-2{--digit-delay:.94s;fill:var(--intro-red)}
 .intro-digit-3{--digit-delay:1.12s}
 .intro-digit-4{--digit-delay:1.30s}
-#japan-intro.intro-dock::before{opacity:0}
-#japan-intro.intro-dock .intro-logo{transform:translate(calc(-50% + var(--dock-x)),calc(-50% + var(--dock-y))) scale(var(--dock-scale))}
 @keyframes intro-left{from{opacity:0;transform:translateX(-150px)}to{opacity:1;transform:translateX(0)}}
 @keyframes intro-right{from{opacity:0;transform:translateX(150px)}to{opacity:1;transform:translateX(0)}}
-@keyframes intro-bump{0%{opacity:0;transform:scale(.3)}60%{opacity:1;transform:scale(1.16)}100%{opacity:1;transform:scale(1)}}
 @keyframes intro-digit{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-@media(prefers-reduced-motion:reduce){#japan-intro{display:none!important}.japan-intro-active .bar .brand{visibility:visible}}
+@media(prefers-reduced-motion:reduce){#japan-intro{display:none!important}}
 
 /* Reservation widgets: content-driven sizing, no squeezed flex columns. */
 .booking-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
@@ -471,47 +468,71 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <nav class="bottom" aria-label="Navigare principală"><div class="bottom-inner" id="nav"></div></nav>
 <div class="modal" id="modal"><section class="dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog-top"><h2 id="modalTitle"></h2><button class="iconbtn" data-action="close" aria-label="Închide" id="close"></button></div><form id="form"></form></section></div>
 <div class="toast" id="toast" role="status"></div><div class="refresh-pill" id="refresh" role="status" aria-live="polite"></div>
-<div id="japan-intro" aria-hidden="true"><svg class="intro-logo" viewBox="0 0 540 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g class="intro-gate"><path d="M12 52 Q100 86 188 52 L174 76 Q100 88 26 76 Z" /><path d="M51 78H63L57 176H44Z M137 78H149L156 176H143Z" /><path d="M29 96H171V106H29Z" /></g><g class="intro-sun"><circle cx="153" cy="33" r="20" /></g><g class="intro-word"><path transform="translate(204.5220 132.8358) scale(0.107741 -0.107741)" d="M252 -14Q172 -14 116.0 18.5Q60 51 23 116L124 191Q146 151 174.0 132.5Q202 114 234 114Q283 114 308.0 144.0Q333 174 333 251V741H481V239Q481 169 457.0 111.5Q433 54 382.5 20.0Q332 -14 252 -14ZM784 -14Q735 -14 697.5 7.5Q660 29 639.5 67.0Q619 105 619 153Q619 242 696.0 291.5Q773 341 941 359Q940 387 931.0 408.5Q922 430 901.5 443.0Q881 456 846 456Q807 456 769.0 441.0Q731 426 692 402L640 500Q673 521 710.0 537.0Q747 553 788.0 563.5Q829 574 873 574Q944 574 992.0 546.0Q1040 518 1064.0 463.0Q1088 408 1088 327V0H968L958 60H953Q917 28 875.0 7.0Q833 -14 784 -14ZM833 101Q864 101 889.5 115.5Q915 130 941 156V268Q873 260 833.0 245.0Q793 230 776.0 209.5Q759 189 759 164Q759 131 779.5 116.0Q800 101 833 101ZM1238 -215V560H1358L1369 502H1372Q1407 532 1449.5 553.0Q1492 574 1537 574Q1606 574 1655.0 538.5Q1704 503 1730.5 439.5Q1757 376 1757 289Q1757 193 1723.0 125.0Q1689 57 1634.5 21.5Q1580 -14 1519 -14Q1483 -14 1447.5 2.0Q1412 18 1380 47L1385 -44V-215ZM1487 107Q1520 107 1547.0 126.5Q1574 146 1590.0 186.0Q1606 226 1606 287Q1606 340 1594.0 377.5Q1582 415 1558.0 434.0Q1534 453 1495 453Q1467 453 1440.5 439.0Q1414 425 1385 396V149Q1412 125 1438.0 116.0Q1464 107 1487 107ZM2019 -14Q1970 -14 1932.5 7.5Q1895 29 1874.5 67.0Q1854 105 1854 153Q1854 242 1931.0 291.5Q2008 341 2176 359Q2175 387 2166.0 408.5Q2157 430 2136.5 443.0Q2116 456 2081 456Q2042 456 2004.0 441.0Q1966 426 1927 402L1875 500Q1908 521 1945.0 537.0Q1982 553 2023.0 563.5Q2064 574 2108 574Q2179 574 2227.0 546.0Q2275 518 2299.0 463.0Q2323 408 2323 327V0H2203L2193 60H2188Q2152 28 2110.0 7.0Q2068 -14 2019 -14ZM2068 101Q2099 101 2124.5 115.5Q2150 130 2176 156V268Q2108 260 2068.0 245.0Q2028 230 2011.0 209.5Q1994 189 1994 164Q1994 131 2014.5 116.0Q2035 101 2068 101ZM2473 0V560H2593L2604 486H2607Q2644 522 2688.0 548.0Q2732 574 2789 574Q2880 574 2921.0 514.5Q2962 455 2962 349V0H2815V331Q2815 396 2796.5 422.0Q2778 448 2736 448Q2702 448 2676.5 432.0Q2651 416 2620 385V0Z" /></g><g class="intro-digit intro-digit-1"><path transform="translate(358.4494 170.8000) scale(0.043777 -0.043777)" d="M42.8798828125 0V84.622314453125Q143.798828125 175.341552734375 215.338623046875 252.0810546875Q286.87841796875 328.820556640625 324.778564453125 395.18017578125Q362.6787109375 461.539794921875 362.6787109375 518.619384765625Q362.6787109375 555.47900390625 350.078857421875 582.3885498046875Q337.47900390625 609.298095703125 312.619384765625 623.7177734375Q287.759765625 638.137451171875 252.04052734375 638.137451171875Q211.620849609375 638.137451171875 178.26123046875 615.6475830078125Q144.901611328125 593.15771484375 116.581787109375 561.51806640625L35.419677734375 641.460205078125Q86.68017578125 696.940673828125 141.200439453125 725.380615234375Q195.720703125 753.820556640625 271.421142578125 753.820556640625Q341.221435546875 753.820556640625 393.581787109375 725.5904541015625Q445.942138671875 697.3603515625 475.182373046875 646.400146484375Q504.422607421875 595.43994140625 504.422607421875 526.419677734375Q504.422607421875 459.1201171875 470.602783203125 389.6505126953125Q436.782958984375 320.180908203125 380.8336181640625 251.0615234375Q324.88427734375 181.942138671875 257.32568359375 115.36328125Q285.765625 118.92333984375 319.2757568359375 121.5933837890625Q352.785888671875 124.263427734375 378.665771484375 124.263427734375H538.862548828125V0Z" /></g><g class="intro-digit intro-digit-2"><circle cx="419.7239" cy="154.3000" r="15.0000" /></g><g class="intro-digit intro-digit-3"><path transform="translate(455.8581 170.8000) scale(0.043777 -0.043777)" d="M42.8798828125 0V84.622314453125Q143.798828125 175.341552734375 215.338623046875 252.0810546875Q286.87841796875 328.820556640625 324.778564453125 395.18017578125Q362.6787109375 461.539794921875 362.6787109375 518.619384765625Q362.6787109375 555.47900390625 350.078857421875 582.3885498046875Q337.47900390625 609.298095703125 312.619384765625 623.7177734375Q287.759765625 638.137451171875 252.04052734375 638.137451171875Q211.620849609375 638.137451171875 178.26123046875 615.6475830078125Q144.901611328125 593.15771484375 116.581787109375 561.51806640625L35.419677734375 641.460205078125Q86.68017578125 696.940673828125 141.200439453125 725.380615234375Q195.720703125 753.820556640625 271.421142578125 753.820556640625Q341.221435546875 753.820556640625 393.581787109375 725.5904541015625Q445.942138671875 697.3603515625 475.182373046875 646.400146484375Q504.422607421875 595.43994140625 504.422607421875 526.419677734375Q504.422607421875 459.1201171875 470.602783203125 389.6505126953125Q436.782958984375 320.180908203125 380.8336181640625 251.0615234375Q324.88427734375 181.942138671875 257.32568359375 115.36328125Q285.765625 118.92333984375 319.2757568359375 121.5933837890625Q352.785888671875 124.263427734375 378.665771484375 124.263427734375H538.862548828125V0Z" /></g><g class="intro-digit intro-digit-4"><path transform="translate(499.9289 170.8000) scale(0.043777 -0.043777)" d="M185.819091796875 0Q190.819091796875 96.3994140625 202.759033203125 177.5289306640625Q214.698974609375 258.658447265625 236.6888427734375 331.298095703125Q258.6787109375 403.937744140625 294.55859375 473.8074951171875Q330.4384765625 543.67724609375 383.098388671875 617.337158203125H50.340087890625V740.820556640625H541.862548828125V651.177978515625Q477.862548828125 572.75830078125 438.5926513671875 501.11865234375Q399.32275390625 429.47900390625 378.44287109375 355.33935546875Q357.56298828125 281.19970703125 348.403076171875 194.8798828125Q339.2431640625 108.56005859375 334.463134765625 0Z" /></g></svg></div>
+<div id="japan-intro" aria-hidden="true"><svg class="intro-logo" viewBox="0 0 540 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g class="intro-gate"><path d="M12 52 Q100 86 188 52 L174 76 Q100 88 26 76 Z" /><path d="M51 78H63L57 176H44Z M137 78H149L156 176H143Z" /><path d="M29 96H171V106H29Z" /></g><g class="intro-word"><path transform="translate(204.5220 132.8358) scale(0.107741 -0.107741)" d="M252 -14Q172 -14 116.0 18.5Q60 51 23 116L124 191Q146 151 174.0 132.5Q202 114 234 114Q283 114 308.0 144.0Q333 174 333 251V741H481V239Q481 169 457.0 111.5Q433 54 382.5 20.0Q332 -14 252 -14ZM784 -14Q735 -14 697.5 7.5Q660 29 639.5 67.0Q619 105 619 153Q619 242 696.0 291.5Q773 341 941 359Q940 387 931.0 408.5Q922 430 901.5 443.0Q881 456 846 456Q807 456 769.0 441.0Q731 426 692 402L640 500Q673 521 710.0 537.0Q747 553 788.0 563.5Q829 574 873 574Q944 574 992.0 546.0Q1040 518 1064.0 463.0Q1088 408 1088 327V0H968L958 60H953Q917 28 875.0 7.0Q833 -14 784 -14ZM833 101Q864 101 889.5 115.5Q915 130 941 156V268Q873 260 833.0 245.0Q793 230 776.0 209.5Q759 189 759 164Q759 131 779.5 116.0Q800 101 833 101ZM1238 -215V560H1358L1369 502H1372Q1407 532 1449.5 553.0Q1492 574 1537 574Q1606 574 1655.0 538.5Q1704 503 1730.5 439.5Q1757 376 1757 289Q1757 193 1723.0 125.0Q1689 57 1634.5 21.5Q1580 -14 1519 -14Q1483 -14 1447.5 2.0Q1412 18 1380 47L1385 -44V-215ZM1487 107Q1520 107 1547.0 126.5Q1574 146 1590.0 186.0Q1606 226 1606 287Q1606 340 1594.0 377.5Q1582 415 1558.0 434.0Q1534 453 1495 453Q1467 453 1440.5 439.0Q1414 425 1385 396V149Q1412 125 1438.0 116.0Q1464 107 1487 107ZM2019 -14Q1970 -14 1932.5 7.5Q1895 29 1874.5 67.0Q1854 105 1854 153Q1854 242 1931.0 291.5Q2008 341 2176 359Q2175 387 2166.0 408.5Q2157 430 2136.5 443.0Q2116 456 2081 456Q2042 456 2004.0 441.0Q1966 426 1927 402L1875 500Q1908 521 1945.0 537.0Q1982 553 2023.0 563.5Q2064 574 2108 574Q2179 574 2227.0 546.0Q2275 518 2299.0 463.0Q2323 408 2323 327V0H2203L2193 60H2188Q2152 28 2110.0 7.0Q2068 -14 2019 -14ZM2068 101Q2099 101 2124.5 115.5Q2150 130 2176 156V268Q2108 260 2068.0 245.0Q2028 230 2011.0 209.5Q1994 189 1994 164Q1994 131 2014.5 116.0Q2035 101 2068 101ZM2473 0V560H2593L2604 486H2607Q2644 522 2688.0 548.0Q2732 574 2789 574Q2880 574 2921.0 514.5Q2962 455 2962 349V0H2815V331Q2815 396 2796.5 422.0Q2778 448 2736 448Q2702 448 2676.5 432.0Q2651 416 2620 385V0Z" /></g><g class="intro-digit intro-digit-1"><path transform="translate(358.4494 170.8000) scale(0.043777 -0.043777)" d="M42.8798828125 0V84.622314453125Q143.798828125 175.341552734375 215.338623046875 252.0810546875Q286.87841796875 328.820556640625 324.778564453125 395.18017578125Q362.6787109375 461.539794921875 362.6787109375 518.619384765625Q362.6787109375 555.47900390625 350.078857421875 582.3885498046875Q337.47900390625 609.298095703125 312.619384765625 623.7177734375Q287.759765625 638.137451171875 252.04052734375 638.137451171875Q211.620849609375 638.137451171875 178.26123046875 615.6475830078125Q144.901611328125 593.15771484375 116.581787109375 561.51806640625L35.419677734375 641.460205078125Q86.68017578125 696.940673828125 141.200439453125 725.380615234375Q195.720703125 753.820556640625 271.421142578125 753.820556640625Q341.221435546875 753.820556640625 393.581787109375 725.5904541015625Q445.942138671875 697.3603515625 475.182373046875 646.400146484375Q504.422607421875 595.43994140625 504.422607421875 526.419677734375Q504.422607421875 459.1201171875 470.602783203125 389.6505126953125Q436.782958984375 320.180908203125 380.8336181640625 251.0615234375Q324.88427734375 181.942138671875 257.32568359375 115.36328125Q285.765625 118.92333984375 319.2757568359375 121.5933837890625Q352.785888671875 124.263427734375 378.665771484375 124.263427734375H538.862548828125V0Z" /></g><g class="intro-digit intro-digit-2"><circle cx="419.7239" cy="154.3000" r="15.0000" /></g><g class="intro-digit intro-digit-3"><path transform="translate(455.8581 170.8000) scale(0.043777 -0.043777)" d="M42.8798828125 0V84.622314453125Q143.798828125 175.341552734375 215.338623046875 252.0810546875Q286.87841796875 328.820556640625 324.778564453125 395.18017578125Q362.6787109375 461.539794921875 362.6787109375 518.619384765625Q362.6787109375 555.47900390625 350.078857421875 582.3885498046875Q337.47900390625 609.298095703125 312.619384765625 623.7177734375Q287.759765625 638.137451171875 252.04052734375 638.137451171875Q211.620849609375 638.137451171875 178.26123046875 615.6475830078125Q144.901611328125 593.15771484375 116.581787109375 561.51806640625L35.419677734375 641.460205078125Q86.68017578125 696.940673828125 141.200439453125 725.380615234375Q195.720703125 753.820556640625 271.421142578125 753.820556640625Q341.221435546875 753.820556640625 393.581787109375 725.5904541015625Q445.942138671875 697.3603515625 475.182373046875 646.400146484375Q504.422607421875 595.43994140625 504.422607421875 526.419677734375Q504.422607421875 459.1201171875 470.602783203125 389.6505126953125Q436.782958984375 320.180908203125 380.8336181640625 251.0615234375Q324.88427734375 181.942138671875 257.32568359375 115.36328125Q285.765625 118.92333984375 319.2757568359375 121.5933837890625Q352.785888671875 124.263427734375 378.665771484375 124.263427734375H538.862548828125V0Z" /></g><g class="intro-digit intro-digit-4"><path transform="translate(499.9289 170.8000) scale(0.043777 -0.043777)" d="M185.819091796875 0Q190.819091796875 96.3994140625 202.759033203125 177.5289306640625Q214.698974609375 258.658447265625 236.6888427734375 331.298095703125Q258.6787109375 403.937744140625 294.55859375 473.8074951171875Q330.4384765625 543.67724609375 383.098388671875 617.337158203125H50.340087890625V740.820556640625H541.862548828125V651.177978515625Q477.862548828125 572.75830078125 438.5926513671875 501.11865234375Q399.32275390625 429.47900390625 378.44287109375 355.33935546875Q357.56298828125 281.19970703125 348.403076171875 194.8798828125Q339.2431640625 108.56005859375 334.463134765625 0Z" /></g></svg><svg class="intro-sun-art" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="0" cy="0" r="0" opacity="0" /></svg></div>
 <script>
 (function(){
- const root=document.documentElement,overlay=document.getElementById('japan-intro'),logo=overlay.querySelector('.intro-logo'),login=document.getElementById('japan-login');
- if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
- root.classList.add('japan-intro-active');
- login.inert=true;
- let finished=false, docking=false;
+ const root=document.documentElement,overlay=document.getElementById('japan-intro'),logo=overlay.querySelector('.intro-logo'),art=overlay.querySelector('.intro-sun-art'),sun=art.querySelector('circle');
+ const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+ if(motion.matches){overlay.remove();return}
+ // Keep the existing app lifecycle independent of the intro. Only user input
+ // is temporarily blocked; authentication and data loading continue underneath.
+ const blocked=Array.from(document.querySelectorAll('body > header,body > #japan-login,body > main,body > nav,body > #modal')).filter(el=>!el.inert);
+ let fallback,frame=0,geometry=null,started=0,revealing=false,finished=false;
+ const roll=[[0,-133,-30,0],[.12,-125,-9,1],[.22,-116,7,1],[.34,-97,12,1],[.48,-73,15,1],[.59,-53,16,1],[.70,-29,15,1],[.78,0,10,1],[.84,0,10,1],[.92,0,-10,1],[1,0,0,1]];
+ const clamp=(n,min=0,max=1)=>Math.min(max,Math.max(min,n));
+ const lerp=(a,b,t)=>a+(b-a)*t;
+ function measure(){
+  const r=logo.getBoundingClientRect(),o=overlay.getBoundingClientRect(),unit=r.width/540;
+  if(!unit||!o.width||!o.height)return;
+  const x=r.left-o.left+153*unit,y=r.top-o.top+33*unit;
+  art.setAttribute('viewBox','0 0 '+o.width+' '+o.height);
+  const distance=Math.max(Math.hypot(x,y),Math.hypot(o.width-x,y),Math.hypot(x,o.height-y),Math.hypot(o.width-x,o.height-y));
+  geometry={x,y,unit,radius:20*unit,cover:distance+4};
+ }
+ function draw(x,y,r,alpha){
+  sun.setAttribute('cx',x);sun.setAttribute('cy',y);sun.setAttribute('r',r);sun.setAttribute('opacity',alpha);
+ }
  function finish(){
-  if(finished)return;
-  finished=true;
+  if(finished)return;finished=true;
+  clearTimeout(fallback);cancelAnimationFrame(frame);
   root.classList.remove('japan-intro-active');
-  login.inert=false;
-  overlay.remove();
+  blocked.forEach(el=>{el.inert=false});
   window.removeEventListener('resize',onResize);
+  motion.removeEventListener?.('change',onMotion);
+  overlay.remove();
  }
- function position(){
-  const target=document.querySelector('[data-theme="dark"] .brand-image-dark')||document.querySelector('.brand-image-light');
-  const end=target.getBoundingClientRect(),initial=overlay.getBoundingClientRect(),width=logo.offsetWidth||logo.getBoundingClientRect().width;
-  // SVG elements do not expose offsetWidth; use computed untransformed width.
-  const unscaled=parseFloat(getComputedStyle(logo).width)||width;
-  if(!end.width||!unscaled){finish();return false}
-  overlay.style.setProperty('--dock-x',(end.left+end.width/2-initial.left-initial.width/2)+'px');
-  overlay.style.setProperty('--dock-y',(end.top+end.height/2-initial.top-initial.height/2)+'px');
-  overlay.style.setProperty('--dock-scale',end.width/unscaled);
-  return true;
+ function tick(now){
+  if(finished)return;
+  if(!geometry){measure();if(!geometry){finish();return}}
+  const g=geometry,t=Math.max(0,now-started),p=clamp((t-1120)/1340);
+  let i=1;while(i<roll.length-1&&p>roll[i][0])i++;
+  const a=roll[i-1],b=roll[i],q=clamp((p-a[0])/(b[0]-a[0]));
+  const x=g.x+lerp(a[1],b[1],q)*g.unit,y=g.y+lerp(a[2],b[2],q)*g.unit;
+  const u=clamp((t-2850)/530),ease=u*u*(3-2*u);
+  draw(x,y,lerp(g.radius,g.cover,ease),lerp(a[3],b[3],q));
+  if(u===1){
+   if(!revealing){revealing=true;
+    frame=requestAnimationFrame(()=>{if(finished)return;overlay.classList.add('reveal');clearTimeout(fallback);fallback=setTimeout(finish,180)});
+   }
+   return;
+  }
+  frame=requestAnimationFrame(tick);
  }
- function onResize(){if(docking)position()}
+ function onResize(){measure();if(revealing&&geometry)draw(geometry.x,geometry.y,geometry.cover,1)}
+ function onMotion(e){if(e.matches)finish()}
+ overlay.addEventListener('transitionend',e=>{if(e.target===overlay&&e.propertyName==='opacity'&&revealing)finish()});
  window.addEventListener('resize',onResize);
- setTimeout(function(){
-  if(finished||!position())return;
-  docking=true;
-  overlay.classList.add('intro-dock');
-  logo.addEventListener('transitionend',e=>{if(e.propertyName==='transform'&&e.target===logo)finish()});
- },2050);
- setTimeout(finish,2900); // Safety fallback if transitionend is not delivered.
+ motion.addEventListener?.('change',onMotion);
+ blocked.forEach(el=>{el.inert=true});
+ root.classList.add('japan-intro-active');
+ draw(0,0,0,0);measure();
+ started=performance.now();frame=requestAnimationFrame(tick);
+ fallback=setTimeout(finish,3800);
 })();
 </script>
 <script>
 'use strict';
-const APP_VERSION='0.4.1';
+const APP_VERSION='0.4.2';
 const ICONS={search:'<circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/>',bookmark:'<path d="M6 4h12v17l-6-4-6 4z"/>',sparkles:'<path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5zM19 2v4m-2-2h4"/>',home:'<path d="M3 10 12 3l9 7v11h-7v-7h-4v7H3z"/>',calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15h2m4 0h2m-8 3h2"/>',ticket:'<path d="M3 7h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4zM14 7v3m0 3v2m0 2v2"/>',train:'<rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 10h14M8 21l2-3m6 0 2 3M9 14h.1m5.9 0h.1"/>',map:'<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/>',wallet:'<rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18m0 3h-6v5h6m-4-2.5h.1"/>',settings:'<path d="M4 7h3m5 0h8M4 12h10m5 0h1M4 17h3m5 0h8"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="16.5" cy="12" r="2.5"/><circle cx="9.5" cy="17" r="2.5"/>',plane:'<path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/>',hotel:'<path d="M3 20V4m18 16V10H3m0 6h18M7 10V7h5v3"/>',pin:'<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/>',food:'<path d="M5 3v8m3-8v8m3-8v8M5 8h6m-3 3v10M19 3c-3 3-4 7-4 10h4m0-10v18"/>',landmark:'<path d="M3 8 12 3l9 5zM4 20h16M6 9v8m4-8v8m4-8v8m4-8v8M3 18h18"/>',plus:'<path d="M12 5v14M5 12h14"/>',edit:'<path d="m14 5 5 5M4 20l5-1L21 7l-4-4L4 16z"/>',trash:'<path d="M3 6h18M9 6V3h6v3m-10 0 1 15h12l1-15M10 10v7m4-7v7"/>',x:'<path d="m6 6 12 12M18 6 6 18"/>',arrow:'<path d="m9 6 6 6-6 6"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/>',moon:'<path d="M20 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11z"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.1"/>',users:'<circle cx="9" cy="8" r="3"/><path d="M2 21v-3a7 7 0 0 1 14 0v3M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 4 5v2"/>',check:'<path d="m4 12 5 5L20 6"/>',up:'<path d="m6 15 6-6 6 6"/>',down:'<path d="m6 9 6 6 6-6"/>',download:'<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>',external:'<path d="M13 3h8v8m0-8L10 14M10 3H3v18h18v-7"/>',compass:'<circle cx="12" cy="12" r="9"/><path d="m15 9-2 4-4 2 2-4z"/>'};
 const ico=n=>'<span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24">'+(ICONS[n]||ICONS.pin)+'</svg></span>';
 let CITIES=[];
