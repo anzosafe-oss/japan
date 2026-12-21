@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Japan 2027</title>
-<meta name="app-version" content="0.3.7">
+<meta name="app-version" content="0.3.8">
 <meta name="japan-invite-support" content="1">
 <link rel="icon" id="japan-favicon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkphcGFuIOKAlCBUb3JpaSBmYXZpY29uIj48dGl0bGU+SmFwYW4g4oCUIFRvcmlpIGZhdmljb248L3RpdGxlPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjgiIGZpbGw9IiNGRkYzREQiLz48Y2lyY2xlIGN4PSI0NSIgY3k9IjEzIiByPSI3IiBmaWxsPSIjQzkyMzIwIi8+PHBhdGggZD0iTTYgMjIgUTMyIDMzIDU4IDIyIEw1MyAzMCBRMzIgMzUgMTEgMzAgWiBNMTYgMzFIMjFMMTkgNTVIMTRaIE00MyAzMUg0OEw1MCA1NUg0NVogTTEyIDM3SDUyVjQxSDEyWiIgZmlsbD0iIzIxNDUyRCIvPjwvc3ZnPgo=" data-dark="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkphcGFuIOKAlCBUb3JpaSBmYXZpY29uIGRhcmsiPjx0aXRsZT5KYXBhbiDigJQgVG9yaWkgZmF2aWNvbiBkYXJrPC90aXRsZT48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSI4IiBmaWxsPSIjMTgyQjIwIi8+PGNpcmNsZSBjeD0iNDUiIGN5PSIxMyIgcj0iNyIgZmlsbD0iI0YwNUM1MCIvPjxwYXRoIGQ9Ik02IDIyIFEzMiAzMyA1OCAyMiBMNTMgMzAgUTMyIDM1IDExIDMwIFogTTE2IDMxSDIxTDE5IDU1SDE0WiBNNDMgMzFINDhMNTAgNTVINDVaIE0xMiAzN0g1MlY0MUgxMloiIGZpbGw9IiNGRkYzREQiLz48L3N2Zz4K" data-light="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkphcGFuIOKAlCBUb3JpaSBmYXZpY29uIj48dGl0bGU+SmFwYW4g4oCUIFRvcmlpIGZhdmljb248L3RpdGxlPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjgiIGZpbGw9IiNGRkYzREQiLz48Y2lyY2xlIGN4PSI0NSIgY3k9IjEzIiByPSI3IiBmaWxsPSIjQzkyMzIwIi8+PHBhdGggZD0iTTYgMjIgUTMyIDMzIDU4IDIyIEw1MyAzMCBRMzIgMzUgMTEgMzAgWiBNMTYgMzFIMjFMMTkgNTVIMTRaIE00MyAzMUg0OEw1MCA1NUg0NVogTTEyIDM3SDUyVjQxSDEyWiIgZmlsbD0iIzIxNDUyRCIvPjwvc3ZnPgo=">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png"><link rel="manifest" href="./manifest.webmanifest">
@@ -259,15 +259,15 @@ html,body{overscroll-behavior-y:contain}
 #gear .icon{width:23px;height:23px;stroke-width:1.75}
 #gear[aria-current="page"]{background:var(--glass-pill);box-shadow:inset 0 0 0 1px var(--glass-edge)}
 #gear:focus-visible{outline:2px solid var(--glass-active);outline-offset:3px}
-.refresh-indicator{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);left:50%;transform:translate(-50%,-160%);z-index:200;background:var(--glass-active);color:var(--paper);padding:9px 16px;border-radius:20px;font-size:12px;pointer-events:none;white-space:nowrap;opacity:0;transition:transform .18s,opacity .18s;box-shadow:0 3px 15px #0002}
+.refresh-indicator{position:fixed;top:calc(var(--header) + env(safe-area-inset-top,0px) + 8px);left:50%;transform:translate(-50%,-160%);z-index:200;background:var(--glass-active);color:var(--paper);padding:9px 16px;border-radius:20px;font-size:12px;pointer-events:none;white-space:nowrap;opacity:0;transition:transform .18s,opacity .18s;box-shadow:0 3px 15px #0002}
 [data-theme=dark] .refresh-indicator{color:var(--bg)}
 .refresh-indicator.visible{transform:translate(-50%,0);opacity:1}.refresh-indicator.loading{font-weight:700}
 @media(prefers-reduced-motion:reduce){.refresh-indicator{transition:none}}
 
-/* Settings: compact two-column layout, including phones. */
+/* Settings: two columns on desktop, full-width rows on phones. */
 .settings-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
 .settings-grid>.panel{min-width:0;overflow-wrap:anywhere}
-.settings-grid .theme-settings{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.settings-grid .theme-settings{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .settings-grid .theme-switch{width:min(100%,168px);min-width:0}
 .settings-grid .family-member .grow{min-width:0}
 .about-copy{line-height:1.65}
@@ -280,18 +280,25 @@ html,body{overscroll-behavior-y:contain}
 #gear .update-dot{position:absolute;top:3px;right:3px;width:10px;height:10px;border-radius:50%;background:#c92320;box-shadow:0 0 0 2px var(--paper);pointer-events:none}
 #gear .update-dot[hidden]{display:none}
 @media(max-width:740px){
- .settings-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
- .settings-grid>.panel{padding:12px}
- .settings-grid h2{font-size:15px}
- .settings-grid .family-member{gap:6px;padding:8px 0}
- .settings-grid .family-avatar{width:26px;height:26px}
- .settings-grid .family-avatar .icon{width:15px;height:15px}
- .settings-grid .family-member strong{font-size:12px}
- .settings-grid small,.settings-grid p{font-size:11px}
- .settings-grid .theme-switch button{font-size:11px;padding:0 4px;gap:2px;min-width:0}
- .settings-grid .theme-switch .icon{width:13px;height:13px}
+ .settings-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+ .settings-grid>.panel{width:100%;padding:15px;min-width:0}
+ .settings-grid .family-member{gap:10px;padding:10px 0}
+ .settings-grid .theme-switch{width:min(100%,168px)}
 }
-@media(max-width:355px){.settings-grid>.panel{padding:10px}.settings-grid .theme-switch .icon{display:none}}
+/* Refresh feedback and notifications use the same material, shape and colors as the glass buttons. */
+.refresh-indicator,.toast,.refresh-pill,.syncing::after{
+ background:var(--glass);color:var(--glass-active);
+ border:1px solid var(--glass-edge);border-radius:999px;
+ box-shadow:var(--control-shadow),inset 0 1px 1px #ffffff30;
+ font-weight:650;font-size:12px;line-height:1.35;
+ padding:10px 16px;box-sizing:border-box;
+ width:max-content;max-width:calc(100vw - 28px);white-space:normal;text-align:center;
+}
+[data-theme=dark] .refresh-indicator{color:var(--glass-active)}
+@supports ((-webkit-backdrop-filter:blur(16px)) or (backdrop-filter:blur(16px))){
+ .refresh-indicator,.toast,.refresh-pill,.syncing::after{background:color-mix(in srgb,var(--glass) 81%,transparent);-webkit-backdrop-filter:blur(20px) saturate(145%);backdrop-filter:blur(20px) saturate(145%)}
+}
+body:has(.refresh-indicator.visible).syncing::after{display:none}
 </style>
 <script>
 (function(){
@@ -446,7 +453,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </script>
 <script>
 'use strict';
-const APP_VERSION='0.3.7';
+const APP_VERSION='0.3.8';
 const ICONS={search:'<circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/>',bookmark:'<path d="M6 4h12v17l-6-4-6 4z"/>',sparkles:'<path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5zM19 2v4m-2-2h4"/>',home:'<path d="M3 10 12 3l9 7v11h-7v-7h-4v7H3z"/>',calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15h2m4 0h2m-8 3h2"/>',ticket:'<path d="M3 7h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4zM14 7v3m0 3v2m0 2v2"/>',train:'<rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 10h14M8 21l2-3m6 0 2 3M9 14h.1m5.9 0h.1"/>',map:'<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/>',wallet:'<rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18m0 3h-6v5h6m-4-2.5h.1"/>',settings:'<path d="M4 7h3m5 0h8M4 12h10m5 0h1M4 17h3m5 0h8"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="16.5" cy="12" r="2.5"/><circle cx="9.5" cy="17" r="2.5"/>',plane:'<path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/>',hotel:'<path d="M3 20V4m18 16V10H3m0 6h18M7 10V7h5v3"/>',pin:'<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/>',food:'<path d="M5 3v8m3-8v8m3-8v8M5 8h6m-3 3v10M19 3c-3 3-4 7-4 10h4m0-10v18"/>',landmark:'<path d="M3 8 12 3l9 5zM4 20h16M6 9v8m4-8v8m4-8v8m4-8v8M3 18h18"/>',plus:'<path d="M12 5v14M5 12h14"/>',edit:'<path d="m14 5 5 5M4 20l5-1L21 7l-4-4L4 16z"/>',trash:'<path d="M3 6h18M9 6V3h6v3m-10 0 1 15h12l1-15M10 10v7m4-7v7"/>',x:'<path d="m6 6 12 12M18 6 6 18"/>',arrow:'<path d="m9 6 6 6-6 6"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/>',moon:'<path d="M20 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11z"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.1"/>',users:'<circle cx="9" cy="8" r="3"/><path d="M2 21v-3a7 7 0 0 1 14 0v3M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 4 5v2"/>',check:'<path d="m4 12 5 5L20 6"/>',up:'<path d="m6 15 6-6 6 6"/>',down:'<path d="m6 9 6 6 6-6"/>',download:'<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>',external:'<path d="M13 3h8v8m0-8L10 14M10 3H3v18h18v-7"/>',compass:'<circle cx="12" cy="12" r="9"/><path d="m15 9-2 4-4 2 2-4z"/>'};
 const ico=n=>'<span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24">'+(ICONS[n]||ICONS.pin)+'</svg></span>';
 let CITIES=[];
