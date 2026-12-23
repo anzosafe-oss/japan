@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Japan 2027</title>
-<meta name="app-version" content="0.6.4">
+<meta name="app-version" content="0.6.5">
 <meta name="japan-invite-support" content="1">
 <link rel="icon" id="japan-favicon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkphcGFuIOKAlCBUb3JpaSBmYXZpY29uIj48dGl0bGU+SmFwYW4g4oCUIFRvcmlpIGZhdmljb248L3RpdGxlPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjgiIGZpbGw9IiNGRkYzREQiLz48Y2lyY2xlIGN4PSI0NSIgY3k9IjEzIiByPSI3IiBmaWxsPSIjQzkyMzIwIi8+PHBhdGggZD0iTTYgMjIgUTMyIDMzIDU4IDIyIEw1MyAzMCBRMzIgMzUgMTEgMzAgWiBNMTYgMzFIMjFMMTkgNTVIMTRaIE00MyAzMUg0OEw1MCA1NUg0NVogTTEyIDM3SDUyVjQxSDEyWiIgZmlsbD0iIzIxNDUyRCIvPjwvc3ZnPgo=" data-dark="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkphcGFuIOKAlCBUb3JpaSBmYXZpY29uIGRhcmsiPjx0aXRsZT5KYXBhbiDigJQgVG9yaWkgZmF2aWNvbiBkYXJrPC90aXRsZT48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSI4IiBmaWxsPSIjMTgyQjIwIi8+PGNpcmNsZSBjeD0iNDUiIGN5PSIxMyIgcj0iNyIgZmlsbD0iI0YwNUM1MCIvPjxwYXRoIGQ9Ik02IDIyIFEzMiAzMyA1OCAyMiBMNTMgMzAgUTMyIDM1IDExIDMwIFogTTE2IDMxSDIxTDE5IDU1SDE0WiBNNDMgMzFINDhMNTAgNTVINDVaIE0xMiAzN0g1MlY0MUgxMloiIGZpbGw9IiNGRkYzREQiLz48L3N2Zz4K" data-light="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkphcGFuIOKAlCBUb3JpaSBmYXZpY29uIj48dGl0bGU+SmFwYW4g4oCUIFRvcmlpIGZhdmljb248L3RpdGxlPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjgiIGZpbGw9IiNGRkYzREQiLz48Y2lyY2xlIGN4PSI0NSIgY3k9IjEzIiByPSI3IiBmaWxsPSIjQzkyMzIwIi8+PHBhdGggZD0iTTYgMjIgUTMyIDMzIDU4IDIyIEw1MyAzMCBRMzIgMzUgMTEgMzAgWiBNMTYgMzFIMjFMMTkgNTVIMTRaIE00MyAzMUg0OEw1MCA1NUg0NVogTTEyIDM3SDUyVjQxSDEyWiIgZmlsbD0iIzIxNDUyRCIvPjwvc3ZnPgo=">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png"><link rel="manifest" href="./manifest.webmanifest">
@@ -454,6 +454,25 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:none!imp
   backdrop-filter:blur(28px) saturate(135%);
  }
 }
+
+/* Unified touch feedback and sliding selection — Japan */
+:root{--button-ease:cubic-bezier(.2,.85,.25,1);--button-time:280ms}
+button:not(:disabled),a.btn,.tabs .tab,.dates .datebtn,button.stat,button.route-city{
+ transition:transform 220ms var(--button-ease),background-color 220ms ease,color 220ms ease,border-color 220ms ease,box-shadow 220ms ease,opacity 220ms ease;
+}
+button:not(:disabled):active,a.btn:active,.tabs .tab:not(:disabled):active,.dates .datebtn:not(:disabled):active,button.stat:not(:disabled):active,button.route-city:not(:disabled):active{
+ transform:scale(.96);transition-duration:100ms;
+}
+.tabs,.dates{position:relative}
+.tabs.has-slide .tab.active,.dates.has-slide .datebtn.active{background:transparent;box-shadow:none}
+.tabs.has-slide .tab:not(.active):hover{background:transparent}
+.dates.has-slide::before{display:none}
+.selection-slide{position:absolute;left:0;top:0;display:block;pointer-events:none;z-index:-1;border-radius:999px;background:var(--glass-pill);box-shadow:0 2px 7px #1a332319,inset 0 1px 1px #ffffff44;transform-origin:0 0}
+@media(prefers-reduced-motion:reduce){
+ button:not(:disabled),a.btn,.tabs .tab,.dates .datebtn,button.stat,button.route-city{transition:none}
+ button:not(:disabled):active,a.btn:active,.tabs .tab:not(:disabled):active,.dates .datebtn:not(:disabled):active,button.stat:not(:disabled):active,button.route-city:not(:disabled):active{transform:none}
+}
+/* End unified touch feedback */
 </style>
 <script>
 (function(){
@@ -632,7 +651,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </script>
 <script>
 'use strict';
-const APP_VERSION='0.6.4';
+const APP_VERSION='0.6.5';
 const ICONS={search:'<circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/>',bookmark:'<path d="M6 4h12v17l-6-4-6 4z"/>',sparkles:'<path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5zM19 2v4m-2-2h4"/>',home:'<path d="M3 10 12 3l9 7v11h-7v-7h-4v7H3z"/>',calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15h2m4 0h2m-8 3h2"/>',ticket:'<path d="M3 7h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4zM14 7v3m0 3v2m0 2v2"/>',train:'<rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 10h14M8 21l2-3m6 0 2 3M9 14h.1m5.9 0h.1"/>',map:'<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/>',wallet:'<rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18m0 3h-6v5h6m-4-2.5h.1"/>',settings:'<path d="M4 7h3m5 0h8M4 12h10m5 0h1M4 17h3m5 0h8"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="16.5" cy="12" r="2.5"/><circle cx="9.5" cy="17" r="2.5"/>',plane:'<path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/>',hotel:'<path d="M3 20V4m18 16V10H3m0 6h18M7 10V7h5v3"/>',pin:'<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/>',food:'<path d="M5 3v8m3-8v8m3-8v8M5 8h6m-3 3v10M19 3c-3 3-4 7-4 10h4m0-10v18"/>',landmark:'<path d="M3 8 12 3l9 5zM4 20h16M6 9v8m4-8v8m4-8v8m4-8v8M3 18h18"/>',plus:'<path d="M12 5v14M5 12h14"/>',edit:'<path d="m14 5 5 5M4 20l5-1L21 7l-4-4L4 16z"/>',trash:'<path d="M3 6h18M9 6V3h6v3m-10 0 1 15h12l1-15M10 10v7m4-7v7"/>',x:'<path d="m6 6 12 12M18 6 6 18"/>',arrow:'<path d="m9 6 6 6-6 6"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/>',moon:'<path d="M20 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11z"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.1"/>',users:'<circle cx="9" cy="8" r="3"/><path d="M2 21v-3a7 7 0 0 1 14 0v3M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 4 5v2"/>',check:'<path d="m4 12 5 5L20 6"/>',up:'<path d="m6 15 6-6 6 6"/>',down:'<path d="m6 9 6 6 6-6"/>',download:'<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>',external:'<path d="M13 3h8v8m0-8L10 14M10 3H3v18h18v-7"/>',compass:'<circle cx="12" cy="12" r="9"/><path d="m15 9-2 4-4 2 2-4z"/>'};
 const ico=n=>'<span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24">'+(ICONS[n]||ICONS.pin)+'</svg></span>';
 let CITIES=[];
@@ -832,7 +851,7 @@ function mapFrameMain(){
  send('waiting');
 }
 function mountOnlineMap(){const frame=document.getElementById('onlineMapFrame');if(!frame||onlineFrame===frame)return;clearOnlineMap();onlineFrame=frame;
- const css='html,body,#map{height:100%;margin:0;width:100%;overflow:hidden}body{background:#e8ebe1;font:14px system-ui}#map{position:absolute;inset:0}.pin{display:grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border:2px solid white;border-radius:20px;background:#ac3041;color:white;font:700 12px system-ui;cursor:pointer;box-shadow:0 2px 6px #0005}.pin.reservation{background:#28543d}.maplibregl-popup-content{font:600 13px system-ui;color:#172a20}.maplibregl-ctrl-attrib{font-size:10px}';
+ const css='html,body,#map{height:100%;margin:0;width:100%;overflow:hidden}body{background:#e8ebe1;font:14px system-ui}#map{position:absolute;inset:0}.pin{display:grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border:2px solid white;border-radius:20px;background:#ac3041;color:white;font:700 12px system-ui;cursor:pointer;box-shadow:0 2px 6px #0005}.pin.reservation{background:#28543d}.maplibregl-popup-content{font:600 13px system-ui;color:#172a20}.maplibregl-ctrl-attrib{font-size:10px}button:not(:disabled){transition:scale 220ms cubic-bezier(.2,.85,.25,1),background-color 220ms ease}button:not(:disabled):active{scale:.96;transition-duration:100ms}@media(prefers-reduced-motion:reduce){button:not(:disabled){transition:none}button:not(:disabled):active{scale:1}}';
  const closeScript='</'+'script>';
  frame.srcdoc='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css" integrity="sha256-eSrJl9z2rm9kPrTi3uRjDIXnBWUmvY+4X/6Dxn1sQbQ=" crossorigin="anonymous"><style>'+css+'</style></head><body><div id="map" aria-label="Map"></div><script src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js" integrity="sha256-taNOaTD/k327ue7IiSz/uAukc8zoiuXKjEZUQy9fDrw=" crossorigin="anonymous">'+closeScript+'<script>('+mapFrameMain.toString()+')();'+closeScript+'</body></html>';
  onlineTimer=setTimeout(()=>{if(onlineFrame===frame)onlineMapFallback()},22000);
@@ -847,7 +866,38 @@ function settings(){const f=family(),who=identity();return pagehead('Setări','C
 
 function applyTheme(){document.documentElement.dataset.theme=db.theme;const favicon=document.getElementById('japan-favicon');favicon.href=db.theme==='dark'?favicon.dataset.dark:favicon.dataset.light;document.getElementById('theme-color').setAttribute('content',db.theme==='dark'?'#182b20':'#fffefa');const themeToggle=document.getElementById('japan-theme-toggle');if(themeToggle)themeToggle.setAttribute('aria-checked',String(db.theme==='light'));const mode=document.getElementById('theme-mode');if(mode)mode.textContent=db.theme==='dark'?'Dark':'Light'}
 function toggleTheme(){db.theme=db.theme==='dark'?'light':'dark';try{localStorage.setItem('japan-theme',db.theme)}catch{}if(confirmedDb)confirmedDb.theme=db.theme;applyTheme()}
-function render(scroll=false){clearOnlineMap();applyTheme();document.getElementById('gear').innerHTML=ico('settings')+'<span class="update-dot" id="gearUpdateDot" hidden aria-hidden="true"></span>';if(page==='settings')document.getElementById('gear').setAttribute('aria-current','page');else document.getElementById('gear').removeAttribute('aria-current');document.getElementById('close').innerHTML=ico('x');const navEl=document.getElementById('nav');let ni=nav.findIndex(([k])=>k===page);navEl.style.setProperty('--nav-index',Math.max(0,ni));navEl.style.setProperty('--nav-visible',ni<0?0:1);navEl.innerHTML=nav.map(([k,i,l])=>'<button class="navbtn '+(page===k?'active':'')+'" data-nav="'+k+'" '+(page===k?'aria-current="page"':'')+'><span class="nav-icon">'+ico(i)+'</span><span>'+l+'</span></button>').join('');document.getElementById('main').innerHTML=({home,itinerary,reservations:reservationsPage,transport:transportPage,map:mapPage,budget:budgetPage,settings}[page]||home)()+version();document.getElementById('main').querySelectorAll('.tabs').forEach(group=>{const selected=group.querySelector('.tab.active');if(!selected||group.scrollWidth<=group.clientWidth)return;const a=selected.getBoundingClientRect(),b=group.getBoundingClientRect();if(a.right>b.right-5)group.scrollLeft+=a.right-b.right+5;else if(a.left<b.left+5)group.scrollLeft-=b.left+5-a.left});renderVersionStatus();if(scroll)window.scrollTo(0,0);if(page==='map')requestAnimationFrame(()=>{if(page==='map'){if(mapOnline)mountOnlineMap();else drawMap()}})}
+
+const slideGroups='.tabs,.dates';
+function slideGeometry(group,el){const g=group.getBoundingClientRect(),r=el.getBoundingClientRect();return {x:r.left-g.left-group.clientLeft+group.scrollLeft,y:r.top-g.top-group.clientTop+group.scrollTop,w:r.width,h:r.height}}
+function captureSelectionSlides(main){
+ const result=new Map();if(main.dataset.renderPage!==page)return result;
+ main.querySelectorAll(slideGroups).forEach(group=>{const el=group.querySelector('.selection-slide')||group.querySelector('button.active');if(el)result.set(group.getAttribute('aria-label'),{...slideGeometry(group,el),scroll:group.scrollLeft,focused:group.contains(document.activeElement)})});
+ return result
+}
+function alignSelectionSlides(){
+ document.querySelectorAll('#main .has-slide').forEach(group=>{const el=group.querySelector('.selection-slide'),selected=group.querySelector('button.active');if(!el||!selected)return;const t=slideGeometry(group,selected);if(!t.w||!t.h)return;const transform='translate('+t.x+'px,'+t.y+'px)';if(el.style.width===t.w+'px'&&el.style.height===t.h+'px'&&el.style.transform===transform)return;el.getAnimations?.().forEach(a=>a.cancel());Object.assign(el.style,{width:t.w+'px',height:t.h+'px',transform})})
+}
+window.addEventListener('resize',alignSelectionSlides,{passive:true});
+document.fonts?.ready.then(alignSelectionSlides);
+function updateSelectionSlides(main,previous){
+ const animate=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+ main.querySelectorAll(slideGroups).forEach(group=>{
+  const selected=group.querySelector('button.active');if(!selected)return;
+  const old=previous.get(group.getAttribute('aria-label'));if(old)group.scrollLeft=old.scroll;
+  if(group.scrollWidth>group.clientWidth){const a=selected.getBoundingClientRect(),b=group.getBoundingClientRect();if(a.right>b.right-5)group.scrollLeft+=a.right-b.right+5;else if(a.left<b.left+5)group.scrollLeft-=b.left+5-a.left}
+  const target=slideGeometry(group,selected);if(!target.w||!target.h)return;
+  const indicator=document.createElement('span');indicator.className='selection-slide';indicator.setAttribute('aria-hidden','true');
+  Object.assign(indicator.style,{width:target.w+'px',height:target.h+'px',transform:'translate('+target.x+'px,'+target.y+'px)'});
+  group.prepend(indicator);group.classList.add('has-slide');
+  if(old&&animate&&old.w>0&&old.h>0&&typeof indicator.animate==='function'&&(Math.abs(old.x-target.x)>0.5||Math.abs(old.y-target.y)>0.5||Math.abs(old.w-target.w)>0.5||Math.abs(old.h-target.h)>0.5)){
+   indicator.animate([{transform:'translate('+old.x+'px,'+old.y+'px) scale('+old.w/target.w+','+old.h/target.h+')'},{transform:indicator.style.transform}],{duration:280,easing:'cubic-bezier(.2,.85,.25,1)'})
+  }
+  if(old?.focused)selected.focus({preventScroll:true})
+ });
+ main.dataset.renderPage=page
+}
+
+function render(scroll=false){const main=document.getElementById('main'),previousSlides=captureSelectionSlides(main);clearOnlineMap();applyTheme();document.getElementById('gear').innerHTML=ico('settings')+'<span class="update-dot" id="gearUpdateDot" hidden aria-hidden="true"></span>';if(page==='settings')document.getElementById('gear').setAttribute('aria-current','page');else document.getElementById('gear').removeAttribute('aria-current');document.getElementById('close').innerHTML=ico('x');const navEl=document.getElementById('nav');let ni=nav.findIndex(([k])=>k===page);navEl.style.setProperty('--nav-index',Math.max(0,ni));navEl.style.setProperty('--nav-visible',ni<0?0:1);navEl.innerHTML=nav.map(([k,i,l])=>'<button class="navbtn '+(page===k?'active':'')+'" data-nav="'+k+'" '+(page===k?'aria-current="page"':'')+'><span class="nav-icon">'+ico(i)+'</span><span>'+l+'</span></button>').join('');document.getElementById('main').innerHTML=({home,itinerary,reservations:reservationsPage,transport:transportPage,map:mapPage,budget:budgetPage,settings}[page]||home)()+version();updateSelectionSlides(main,previousSlides);renderVersionStatus();if(scroll)window.scrollTo(0,0);if(page==='map')requestAnimationFrame(()=>{if(page==='map'){if(mapOnline)mountOnlineMap();else drawMap()}})}
 const field=(label,name,value='',type='text',extra='')=>'<label class="field">'+esc(label)+'<input type="'+type+'" name="'+name+'" value="'+esc(value??'')+'" '+extra+'></label>';
 const select=(label,name,value,options)=>'<label class="field">'+esc(label)+'<select name="'+name+'">'+options.map(([k,l])=>'<option value="'+esc(k)+'" '+(k===value?'selected':'')+'>'+esc(l)+'</option>').join('')+'</select></label>';
 const area=(label,name,value='')=>'<label class="field">'+esc(label)+'<textarea name="'+name+'">'+esc(value||'')+'</textarea></label>';
